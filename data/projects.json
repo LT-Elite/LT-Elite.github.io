@@ -52,18 +52,10 @@
       "showMessages": true
     },
     ".github": {
-      "label": "Identité & outils",
-      "category": "Infrastructure",
-      "url": null,
-      "description": "Identité visuelle, page de l'organisation et outils internes.",
-      "showMessages": true
+      "hidden": true
     },
     "LT-Elite.github.io": {
-      "label": "Identité & outils",
-      "category": "Infrastructure",
-      "url": null,
-      "description": "Identité visuelle, page de l'organisation et outils internes.",
-      "showMessages": true
+      "hidden": true
     },
     "autorain": {
       "hidden": true
