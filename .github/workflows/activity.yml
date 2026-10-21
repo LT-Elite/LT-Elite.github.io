@@ -1,0 +1,46 @@
+name: Activité et déploiement
+
+# Actualise data/activity.json depuis les dépôts LT-Elite puis publie le site sur GitHub Pages.
+# Tourne sur un runner GitHub (dépôt public) : jamais sur l'infra LT.
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collecte de l'activité
+        env:
+          GH_TOKEN: ${{ secrets.ORG_READ_TOKEN }}
+        run: |
+          if [ -n "$GH_TOKEN" ]; then node scripts/build-activity.mjs
+          else echo "::warning::Secret ORG_READ_TOKEN absent : publication des données existantes"; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - uses: actions/deploy-pages@v4
+        id: deploy
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
