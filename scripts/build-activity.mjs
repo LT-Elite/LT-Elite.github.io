@@ -3,7 +3,7 @@
 // Usage : GH_TOKEN=<jeton lecture seule> node scripts/build-activity.mjs
 // Ne publie jamais de nom de dépôt privé : seulement le nom public défini dans data/projects.json.
 import { readFile, writeFile, mkdir } from "node:fs/promises";
-import { hero, projects as projectsSvg, stack } from "./readme-svg.mjs";
+import { hero, projects as projectsSvg, stack, spotlight, pillars } from "./readme-svg.mjs";
 
 const ORG = process.env.ORG || "LT-Elite";
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
@@ -160,15 +160,14 @@ function card(o) {
   <rect width="${W}" height="${H}" rx="18" fill="url(#glow)"/>
   <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>
   <circle cx="40" cy="38" r="5" fill="#22C55E"/>
-  <text x="54" y="43" font-size="14" font-weight="700" fill="#F1F5FB">Activité LT</text>
-  <text x="140" y="43" font-size="12.5" fill="#5D6B83">en direct · ${x(new Date(o.generatedAt).toLocaleString("fr-FR", { timeZone: "Europe/Paris", dateStyle: "short", timeStyle: "short" }))}</text>
+  <text x="54" y="43" font-size="14" font-weight="700" fill="#F1F5FB">Activité</text>
+  <text x="118" y="43" font-size="12.5" fill="#5D6B83">en direct · ${x(new Date(o.generatedAt).toLocaleString("fr-FR", { timeZone: "Europe/Paris", dateStyle: "short", timeStyle: "short" }))}</text>
   ${stat(32, o.totals.commits, "commits · 6 mois")}${stat(180, o.totals.last30, "commits · 30 jours")}${stat(330, o.totals.activeDays, "jours actifs")}
   ${cells}
   <text x="32" y="${Y0 + 7 * (S + G) + 22}" font-size="11.5" fill="#5D6B83">26 dernières semaines</text>
   <line x1="484" y1="32" x2="484" y2="${H - 32}" stroke="#FFFFFF" stroke-opacity=".08"/>
   <text x="508" y="43" font-size="14" font-weight="700" fill="#F1F5FB">Derniers commits</text>
   ${feed}
-  <text x="${W - 32}" y="${H - 22}" text-anchor="end" font-size="12" font-weight="700" fill="url(#t)">lt-elite.github.io</text>
 </svg>
 `;
 }
@@ -180,4 +179,6 @@ await writeFile(new URL("../assets/activity.svg", import.meta.url), card(out));
 await writeFile(new URL("hero.svg", R), hero(markB64, out.totals));
 await writeFile(new URL("projects.svg", R), projectsSvg(out.projects));
 await writeFile(new URL("stack.svg", R), stack());
+await writeFile(new URL("techconfort.svg", R), spotlight());
+await writeFile(new URL("pillars.svg", R), pillars());
 console.log(`activity.json : ${out.totals.commits} commits, ${out.totals.projects} projets, ${out.totals.contributors} contributeurs`);

@@ -2,16 +2,74 @@
   "_comment": "Ce qui est publié sur la page. hidden=true : le dépôt est totalement exclu (ni nom, ni totaux). showMessages=true : les messages de commit sont publics. Un dépôt absent de cette liste compte dans « Projets internes », sauf s'il a le topic GitHub « lt-showcase » : il s'affiche alors avec son nom, sa description et son lien.",
   "showcaseTopic": "lt-showcase",
   "projects": {
-    "LBMProvence-v3":   { "label": "Le Baiser de la Mariée", "category": "E-commerce",     "url": "https://lebaiserdelamariee.com", "description": "Boutique en ligne de robes de mariée : catalogue, paiement sécurisé, espace client et atelier.", "showMessages": true },
-    "LBMProvence":      { "label": "Le Baiser de la Mariée", "category": "E-commerce",     "url": "https://lebaiserdelamariee.com", "description": "Boutique en ligne de robes de mariée : catalogue, paiement sécurisé, espace client et atelier.", "showMessages": true },
-    "lebaiserdelamariee": { "label": "Le Baiser de la Mariée", "category": "E-commerce",   "url": "https://lebaiserdelamariee.com", "description": "Boutique en ligne de robes de mariée : catalogue, paiement sécurisé, espace client et atelier.", "showMessages": true },
-    "tech-confortv2":   { "label": "Tech Confort",           "category": "Site vitrine",   "url": "https://tech-confort.store",     "description": "Site vitrine et prise de contact pour une entreprise de services.", "showMessages": true },
-    "TechConfort-Provence-Website": { "label": "Tech Confort", "category": "Site vitrine", "url": "https://tech-confort.store",     "description": "Site vitrine et prise de contact pour une entreprise de services.", "showMessages": true },
-    "TechRider":        { "label": "TechRider",              "category": "E-commerce",     "url": "https://techrider.fr",           "description": "Boutique en ligne avec paiement Stripe et suivi de commande.", "showMessages": true },
-    "lelite-bot":       { "label": "Praetorian",             "category": "Bot Discord",    "url": "https://praetorian.lelite.ovh",  "description": "Bot Discord de modération et de gestion de communauté, avec tableau de bord web.", "showMessages": true },
-    ".github":          { "label": "LT — site & identité",   "category": "Infrastructure", "url": "https://github.com/LT-Elite",    "description": "Identité visuelle, page de l'organisation et ce site.", "showMessages": true },
-    "LT-Elite.github.io": { "label": "LT — site & identité", "category": "Infrastructure", "url": "https://lt-elite.github.io",     "description": "Identité visuelle, page de l'organisation et ce site.", "showMessages": true },
-    "autorain":         { "hidden": true },
-    "AnkaBot":          { "hidden": true }
+    "LBMProvence-v3": {
+      "label": "Le Baiser de la Mariée",
+      "category": "E-commerce",
+      "url": "https://lebaiserdelamariee.com",
+      "description": "Boutique en ligne de robes de mariée : catalogue, paiement sécurisé, espace client et atelier.",
+      "showMessages": true
+    },
+    "LBMProvence": {
+      "label": "Le Baiser de la Mariée",
+      "category": "E-commerce",
+      "url": "https://lebaiserdelamariee.com",
+      "description": "Boutique en ligne de robes de mariée : catalogue, paiement sécurisé, espace client et atelier.",
+      "showMessages": true
+    },
+    "lebaiserdelamariee": {
+      "label": "Le Baiser de la Mariée",
+      "category": "E-commerce",
+      "url": "https://lebaiserdelamariee.com",
+      "description": "Boutique en ligne de robes de mariée : catalogue, paiement sécurisé, espace client et atelier.",
+      "showMessages": true
+    },
+    "tech-confortv2": {
+      "label": "Tech Confort",
+      "category": "Entreprise",
+      "url": "https://tech-confort.store",
+      "description": "Notre entreprise de maintenance informatique, dépannage et sites web.",
+      "showMessages": true
+    },
+    "TechConfort-Provence-Website": {
+      "label": "Tech Confort",
+      "category": "Entreprise",
+      "url": "https://tech-confort.store",
+      "description": "Notre entreprise de maintenance informatique, dépannage et sites web.",
+      "showMessages": true
+    },
+    "TechRider": {
+      "label": "TechRider",
+      "category": "E-commerce",
+      "url": "https://techrider.fr",
+      "description": "Boutique en ligne avec paiement Stripe et suivi de commande.",
+      "showMessages": true
+    },
+    "lelite-bot": {
+      "label": "Praetorian",
+      "category": "Bot Discord",
+      "url": "https://praetorian.lelite.ovh",
+      "description": "Bot Discord de modération et de gestion de communauté, avec tableau de bord web.",
+      "showMessages": true
+    },
+    ".github": {
+      "label": "Identité & outils",
+      "category": "Infrastructure",
+      "url": null,
+      "description": "Identité visuelle, page de l'organisation et outils internes.",
+      "showMessages": true
+    },
+    "LT-Elite.github.io": {
+      "label": "Identité & outils",
+      "category": "Infrastructure",
+      "url": null,
+      "description": "Identité visuelle, page de l'organisation et outils internes.",
+      "showMessages": true
+    },
+    "autorain": {
+      "hidden": true
+    },
+    "AnkaBot": {
+      "hidden": true
+    }
   }
 }

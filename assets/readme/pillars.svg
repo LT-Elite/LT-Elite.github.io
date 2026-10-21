@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="214" viewBox="0 0 880 214" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1A33"/><stop offset=".55" stop-color="#080E1B"/><stop offset="1" stop-color="#05080F"/></linearGradient>
+  <linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#93C5FD"/><stop offset=".5" stop-color="#3B82F6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/></pattern><linearGradient id="pc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111B30"/><stop offset="1" stop-color="#090F1C"/></linearGradient></defs>
+<g>
+      <rect x="0.5" y=".5" width="281.6666666666667" height="213" rx="16" fill="url(#pc)" stroke="#FFFFFF" stroke-opacity=".09"/>
+      <rect x="26" y="26" width="44" height="44" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".3"/>
+      <g transform="translate(36 36)" fill="none" stroke="#93C5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></g>
+      <text x="256.6666666666667" y="54" text-anchor="end" font-size="13" font-weight="700" fill="#FFFFFF" fill-opacity=".18" letter-spacing="1">01</text>
+      <text x="26" y="92" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">Build</text>
+      <text x="26" y="118" font-size="13" fill="#8C9BB4">Sites, boutiques et bots en</text><text x="26" y="138" font-size="13" fill="#8C9BB4">TypeScript, Next.js et Go. Chaque</text><text x="26" y="158" font-size="13" fill="#8C9BB4">changement est revu et testé.</text>
+    </g><g>
+      <rect x="299.1666666666667" y=".5" width="281.6666666666667" height="213" rx="16" fill="url(#pc)" stroke="#FFFFFF" stroke-opacity=".09"/>
+      <rect x="324.6666666666667" y="26" width="44" height="44" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".3"/>
+      <g transform="translate(334.6666666666667 36)" fill="none" stroke="#93C5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></g>
+      <text x="555.3333333333334" y="54" text-anchor="end" font-size="13" font-weight="700" fill="#FFFFFF" fill-opacity=".18" letter-spacing="1">02</text>
+      <text x="324.6666666666667" y="92" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">Host</text>
+      <text x="324.6666666666667" y="118" font-size="13" fill="#8C9BB4">Notre propre cloud : cluster</text><text x="324.6666666666667" y="138" font-size="13" fill="#8C9BB4">Proxmox, services isolés,</text><text x="324.6666666666667" y="158" font-size="13" fill="#8C9BB4">Cloudflare en façade et</text><text x="324.6666666666667" y="178" font-size="13" fill="#8C9BB4">sauvegardes chaque nuit.</text>
+    </g><g>
+      <rect x="597.8333333333334" y=".5" width="281.6666666666667" height="213" rx="16" fill="url(#pc)" stroke="#FFFFFF" stroke-opacity=".09"/>
+      <rect x="623.3333333333334" y="26" width="44" height="44" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".3"/>
+      <g transform="translate(633.3333333333334 36)" fill="none" stroke="#93C5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></g>
+      <text x="854" y="54" text-anchor="end" font-size="13" font-weight="700" fill="#FFFFFF" fill-opacity=".18" letter-spacing="1">03</text>
+      <text x="623.3333333333334" y="92" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">Automate</text>
+      <text x="623.3333333333334" y="118" font-size="13" fill="#8C9BB4">CI/CD sur un runner dédié,</text><text x="623.3333333333334" y="138" font-size="13" fill="#8C9BB4">surveillance continue, bascule</text><text x="623.3333333333334" y="158" font-size="13" fill="#8C9BB4">automatique en maintenance et</text><text x="623.3333333333334" y="178" font-size="13" fill="#8C9BB4">alertes en temps réel.</text>
+    </g>
+</svg>

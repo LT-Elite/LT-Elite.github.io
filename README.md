@@ -1,10 +1,10 @@
-# lt-elite.github.io
+# Visuels du README LT-Elite
 
-Site de présentation de LT — https://lt-elite.github.io
+Ce dépôt sert uniquement à héberger et actualiser les images du README de l'organisation (`assets/readme/*.svg`).
+La page d'accueil redirige vers https://github.com/LT-Elite.
 
-- `index.html` : la page (HTML/CSS/JS sans dépendance).
 - `data/projects.json` : ce qui est rendu public, projet par projet (`hidden`, `showMessages`).
-- `scripts/build-activity.mjs` : collecte l'activité des dépôts et écrit `data/activity.json`.
-- `.github/workflows/activity.yml` : actualisation toutes les 30 minutes et déploiement GitHub Pages.
+- `scripts/build-activity.mjs` + `scripts/readme-svg.mjs` : collecte l'activité et génère les visuels.
+- `.github/workflows/activity.yml` : actualisation toutes les 30 minutes.
 
 Pour afficher un nouveau projet, ajoute le topic `lt-showcase` à son dépôt, ou une entrée dans `data/projects.json`.

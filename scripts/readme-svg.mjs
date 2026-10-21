@@ -61,9 +61,9 @@ export function hero(markPngB64, totals) {
   <text class="in d1" x="410" y="194" font-size="58" font-weight="800" fill="url(#tx)" letter-spacing="-2">Automate.<tspan class="caret" fill="#60A5FA" font-weight="300">|</tspan></text>
   <g class="in d2">
     <circle class="live" cx="422" cy="226" r="5" fill="#22C55E"/><circle cx="422" cy="226" r="5" fill="#22C55E"/>
-    <text x="436" y="231" font-size="14" fill="#8C9BB4"><tspan font-weight="700" fill="#E8EEF8">LT</tspan>   ·   <tspan fill="#E8EEF8" font-weight="600">${nf(totals.last30)}</tspan> commits ces 30 derniers jours</text>
+    <text x="436" y="231" font-size="14" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="600">${nf(totals.last30)}</tspan> commits ces 30 derniers jours</text>
   </g>
-  <text class="in d3" x="414" y="258" font-size="13" fill="#5D6B83">Sites e-commerce  ·  Bots Discord  ·  Infrastructure auto-hébergée</text>
+  <text class="in d3" x="414" y="258" font-size="13" fill="#5D6B83">Maintenance informatique  ·  Sites web  ·  Bots  ·  Infrastructure</text>
 </g>
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="21.5" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>
 </svg>
@@ -127,3 +127,73 @@ export function stack() {
   const H = y + 41;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${F}">${out}</svg>\n`;
 }
+
+// Carte vitrine de l'entreprise Tech Confort.
+export function spotlight() {
+  const W = 880, H = 210;
+  const chips = ["Maintenance", "Dépannage", "Installation", "Sites web", "Hébergement"];
+  let cx = 40, chipSvg = "";
+  for (const c of chips) {
+    const w = Math.round(c.length * 7.4 + 30);
+    chipSvg += `<rect x="${cx + .5}" y="148.5" width="${w - 1}" height="31" rx="15.5" fill="#FFFFFF" fill-opacity=".05" stroke="#FFFFFF" stroke-opacity=".12"/>
+      <text x="${cx + w / 2}" y="169" text-anchor="middle" font-size="13" font-weight="500" fill="#E8EEF8">${esc(c)}</text>`;
+    cx += w + 8;
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${F}">
+<defs>${DEFS}
+  <linearGradient id="sp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16295C"/><stop offset=".55" stop-color="#0C1630"/><stop offset="1" stop-color="#070C19"/></linearGradient>
+  <radialGradient id="ic" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3B82F6" stop-opacity=".5"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+  <clipPath id="sc"><rect width="${W}" height="${H}" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#sc)">
+  <rect width="${W}" height="${H}" fill="url(#sp)"/>
+  <rect width="${W}" height="${H}" fill="url(#grid)"/>
+  <circle cx="760" cy="96" r="120" fill="url(#ic)"/>
+</g>
+<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="19.5" fill="none" stroke="url(#tx)" stroke-opacity=".55"/>
+<text x="40" y="50" font-size="12" font-weight="700" fill="#60A5FA" letter-spacing="2.5">NOTRE ENTREPRISE</text>
+<text x="40" y="94" font-size="38" font-weight="800" fill="#F5F8FD" letter-spacing="-1.2">Tech Confort</text>
+<text x="40" y="124" font-size="16" fill="#AEBBD3">Maintenance informatique &amp; services numériques, de A à Z.</text>
+${chipSvg}
+<g transform="translate(712 48)">
+  <rect width="96" height="96" rx="26" fill="#0B1220" fill-opacity=".7" stroke="#60A5FA" stroke-opacity=".35"/>
+  <g fill="none" stroke="#93C5FD" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="22" y="24" width="52" height="36" rx="5"/><path d="M38 72h20M48 60v12"/>
+    <path d="M37 42l7 7 14-14" stroke="#60A5FA"/>
+  </g>
+</g>
+<text x="760" y="176" text-anchor="middle" font-size="13.5" font-weight="700" fill="url(#tx)">tech-confort.store ↗</text>
+</svg>
+`;
+}
+
+// Trois piliers : Build, Host, Automate.
+export function pillars() {
+  const W = 880, GAP = 16, CW = (W - 2 * GAP) / 3, H = 214;
+  const items = [
+    ["01", "Build", "Sites, boutiques et bots en TypeScript, Next.js et Go. Chaque changement est revu et testé.",
+      '<path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/>'],
+    ["02", "Host", "Notre propre cloud : cluster Proxmox, services isolés, Cloudflare en façade et sauvegardes chaque nuit.",
+      '<rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/>'],
+    ["03", "Automate", "CI/CD sur un runner dédié, surveillance continue, bascule automatique en maintenance et alertes en temps réel.",
+      '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>'],
+  ];
+  const cards = items.map(([n, t, d, icon], i) => {
+    const x = i * (CW + GAP);
+    const lines = wrap(d, 34, 4).map((l, k) => `<text x="${x + 26}" y="${y0 + 118 + k * 20}" font-size="13" fill="#8C9BB4">${esc(l)}</text>`).join("");
+    return `<g>
+      <rect x="${x + .5}" y=".5" width="${CW - 1}" height="${H - 1}" rx="16" fill="url(#pc)" stroke="#FFFFFF" stroke-opacity=".09"/>
+      <rect x="${x + 26}" y="26" width="44" height="44" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".3"/>
+      <g transform="translate(${x + 36} 36)" fill="none" stroke="#93C5FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${icon}</g>
+      <text x="${x + CW - 26}" y="54" text-anchor="end" font-size="13" font-weight="700" fill="#FFFFFF" fill-opacity=".18" letter-spacing="1">${n}</text>
+      <text x="${x + 26}" y="${y0 + 92}" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">${esc(t)}</text>
+      ${lines}
+    </g>`;
+  });
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${F}">
+<defs>${DEFS}<linearGradient id="pc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111B30"/><stop offset="1" stop-color="#090F1C"/></linearGradient></defs>
+${cards.join("")}
+</svg>
+`;
+}
+const y0 = 0;
