@@ -2,7 +2,8 @@
 // Collecte l'activité des dépôts LT-Elite et écrit data/activity.json (données publiques uniquement).
 // Usage : GH_TOKEN=<jeton lecture seule> node scripts/build-activity.mjs
 // Ne publie jamais de nom de dépôt privé : seulement le nom public défini dans data/projects.json.
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { hero, projects as projectsSvg, stack } from "./readme-svg.mjs";
 
 const ORG = process.env.ORG || "LT-Elite";
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
@@ -26,7 +27,7 @@ function sanitize(msg) {
        .replace(/https?:\/\/\S+/g, "•••")                            // URL
        .replace(/\b[a-f0-9]{24,}\b/gi, "•••")                         // hash/jetons longs
        .replace(/\S+\.(sh|env|sql|conf|service|pem|key|ya?ml|json)\b/gi, "•••")  // fichiers techniques
-       .replace(/\b(minipc|larkbox|r630|ct\d{3}|vm\d{3}|lbm-pc|pc-kappa)[\w-]*/gi, "•••")  // machines
+       .replace(/\b(mini[ -]?pc|minipc|larkbox|r630|ct\d{3}|vm\d{3}|lbm-pc|pc-kappa)[\w-]*/gi, "•••")  // machines
        .replace(/\s+/g, " ");
   return m.length > 110 ? m.slice(0, 107) + "…" : m;
 }
@@ -76,6 +77,8 @@ for (const repo of repos) {
     const day = date.slice(0, 10);
     dayCount.set(day, (dayCount.get(day) || 0) + 1);
     p.commits++;
+    const wk = Math.floor((Date.now() - new Date(date)) / (7 * 864e5));
+    if (wk < 12) { p.weeks ||= Array(12).fill(0); p.weeks[11 - wk]++; }
     if (!p.lastCommit || date > p.lastCommit) p.lastCommit = date;
     const login = c.author?.login || null;
     if (login) authors.add(login);
@@ -116,4 +119,65 @@ const out = {
   recent: recent.slice(0, 40),
 };
 await writeFile(new URL("../data/activity.json", import.meta.url), JSON.stringify(out, null, 1) + "\n");
+// ---------- carte SVG pour le README de l'organisation ----------
+function card(o) {
+  const x = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&apos;" }[c]));
+  const nf = (n) => n.toLocaleString("fr-FR").replace(/ | /g, " ");
+  const ago = (iso) => {
+    const m = Math.max(1, Math.round((Date.now() - new Date(iso)) / 60000));
+    if (m < 60) return `il y a ${m} min`;
+    const h = Math.round(m / 60); if (h < 24) return `il y a ${h} h`;
+    const d = Math.round(h / 24); return `il y a ${d} j`;
+  };
+  const W = 880, H = 340, F = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif";
+  // carte de contributions : 26 colonnes x 7 lignes, semaines commençant le lundi
+  const days = o.days.slice(-182);
+  const pad = (new Date(days[0].date + "T00:00:00Z").getUTCDay() + 6) % 7;
+  const max = Math.max(1, ...days.map((d) => d.count));
+  const col = (c) => (c === 0 ? "#141C2E" : c < max * 0.15 ? "#173058" : c < max * 0.4 ? "#1E4C99" : c < max * 0.75 ? "#2F6FE6" : "#60A5FA");
+  const S = 13, G = 3, X0 = 32, Y0 = 150;
+  let cells = "";
+  days.forEach((d, i) => {
+    const k = i + pad, cx = X0 + Math.floor(k / 7) * (S + G), cy = Y0 + (k % 7) * (S + G);
+    cells += `<rect x="${cx}" y="${cy}" width="${S}" height="${S}" rx="3" fill="${col(d.count)}"><title>${d.count} commits · ${d.date}</title></rect>`;
+  });
+  const stat = (lx, n, l) => `<text x="${lx}" y="104" font-size="30" font-weight="800" fill="#F1F5FB" letter-spacing="-1">${nf(n)}</text><text x="${lx}" y="126" font-size="12.5" fill="#8C9BB4">${x(l)}</text>`;
+  const feed = o.recent.slice(0, 6).map((c, i) => {
+    const y = 74 + i * 42;
+    const msg = c.message || "Commit privé";
+    const short = msg.length > 46 ? msg.slice(0, 45) + "…" : msg;
+    return `<circle cx="514" cy="${y + 2}" r="4" fill="${i === 0 ? "#22C55E" : "#2F6FE6"}"/>
+      <text x="530" y="${y + 7}" font-size="13.5" fill="${c.message ? "#E8EEF8" : "#8C9BB4"}" ${c.message ? "" : 'font-style="italic"'}>${x(short)}</text>
+      <text x="530" y="${y + 25}" font-size="11.5" fill="#5D6B83"><tspan fill="#93C5FD">${x(c.project)}</tspan>  ·  ${x(ago(c.date))}</text>`;
+  }).join("");
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${F}">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1A33"/><stop offset=".55" stop-color="#080E1B"/><stop offset="1" stop-color="#05080F"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(120 40) scale(420 260)"><stop offset="0" stop-color="#3B82F6" stop-opacity=".28"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+    <linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#93C5FD"/><stop offset=".5" stop-color="#3B82F6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  </defs>
+  <rect width="${W}" height="${H}" rx="18" fill="url(#bg)"/>
+  <rect width="${W}" height="${H}" rx="18" fill="url(#glow)"/>
+  <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>
+  <circle cx="40" cy="38" r="5" fill="#22C55E"/>
+  <text x="54" y="43" font-size="14" font-weight="700" fill="#F1F5FB">Activité LT</text>
+  <text x="140" y="43" font-size="12.5" fill="#5D6B83">en direct · ${x(new Date(o.generatedAt).toLocaleString("fr-FR", { timeZone: "Europe/Paris", dateStyle: "short", timeStyle: "short" }))}</text>
+  ${stat(32, o.totals.commits, "commits · 6 mois")}${stat(180, o.totals.last30, "commits · 30 jours")}${stat(330, o.totals.activeDays, "jours actifs")}
+  ${cells}
+  <text x="32" y="${Y0 + 7 * (S + G) + 22}" font-size="11.5" fill="#5D6B83">26 dernières semaines</text>
+  <line x1="484" y1="32" x2="484" y2="${H - 32}" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <text x="508" y="43" font-size="14" font-weight="700" fill="#F1F5FB">Derniers commits</text>
+  ${feed}
+  <text x="${W - 32}" y="${H - 22}" text-anchor="end" font-size="12" font-weight="700" fill="url(#t)">lt-elite.github.io</text>
+</svg>
+`;
+}
+const R = new URL("../assets/readme/", import.meta.url);
+await mkdir(R, { recursive: true });
+const markB64 = (await readFile(new URL("../assets/mark-240.png", import.meta.url))).toString("base64");
+await writeFile(new URL("activity.svg", R), card(out));
+await writeFile(new URL("../assets/activity.svg", import.meta.url), card(out));
+await writeFile(new URL("hero.svg", R), hero(markB64, out.totals));
+await writeFile(new URL("projects.svg", R), projectsSvg(out.projects));
+await writeFile(new URL("stack.svg", R), stack());
 console.log(`activity.json : ${out.totals.commits} commits, ${out.totals.projects} projets, ${out.totals.contributors} contributeurs`);

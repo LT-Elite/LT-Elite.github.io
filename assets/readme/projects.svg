@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="566" viewBox="0 0 880 566" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1A33"/><stop offset=".55" stop-color="#080E1B"/><stop offset="1" stop-color="#05080F"/></linearGradient>
+  <linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#93C5FD"/><stop offset=".5" stop-color="#3B82F6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/></pattern><linearGradient id="cta" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B3576"/><stop offset=".6" stop-color="#0F1A38"/><stop offset="1" stop-color="#0A1020"/></linearGradient><linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111B30"/><stop offset="1" stop-color="#090F1C"/></linearGradient></defs>
+<g>
+      <rect x="0.5" y="0.5" width="431" height="177" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity=".09"/>
+      <rect x="24" y="22" width="94" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
+      <text x="71" y="38" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">E-commerce</text>
+      <text x="408" y="39" text-anchor="end" font-size="12" font-weight="600" fill="#60A5FA">lebaiserdelamariee.com ↗</text>
+      <text x="24" y="80" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">Le Baiser de la Mariée</text>
+      <text x="24" y="104" font-size="13" fill="#8C9BB4">Boutique en ligne de robes de mariée : catalogue,</text><text x="24" y="123" font-size="13" fill="#8C9BB4">paiement sécurisé, espace client et atelier.</text>
+      <line x1="24" y1="134" x2="236" y2="134" stroke="#FFFFFF" stroke-opacity=".07"/>
+      <text x="24" y="158" font-size="12.5" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="700">935</tspan> commits · il y a 23 min</text>
+      <polyline points="262,149.52280701754387 274.5,149.94035087719297 287,149.82105263157894 299.5,149.46315789473684 312,150 324.5,149.76140350877193 337,149.3438596491228 349.5,150 362,147.1964912280702 374.5,147.01754385964912 387,116 399.5,142.60350877192982" fill="none" stroke="url(#tx)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <polygon points="262,150 262,149.52280701754387 274.5,149.94035087719297 287,149.82105263157894 299.5,149.46315789473684 312,150 324.5,149.76140350877193 337,149.3438596491228 349.5,150 362,147.1964912280702 374.5,147.01754385964912 387,116 399.5,142.60350877192982 399.5,150" fill="#3B82F6" fill-opacity=".12"/>
+      <text x="408" y="166" text-anchor="end" font-size="10.5" fill="#5D6B83">12 semaines</text>
+    </g><g>
+      <rect x="448.5" y="0.5" width="431" height="177" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity=".09"/>
+      <rect x="472" y="22" width="101.2" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
+      <text x="522.6" y="38" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">Bot Discord</text>
+      <text x="856" y="39" text-anchor="end" font-size="12" font-weight="600" fill="#60A5FA">praetorian.lelite.ovh ↗</text>
+      <text x="472" y="80" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">Praetorian</text>
+      <text x="472" y="104" font-size="13" fill="#8C9BB4">Bot Discord de modération et de gestion de</text><text x="472" y="123" font-size="13" fill="#8C9BB4">communauté, avec tableau de bord web.</text>
+      <line x1="472" y1="134" x2="684" y2="134" stroke="#FFFFFF" stroke-opacity=".07"/>
+      <text x="472" y="158" font-size="12.5" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="700">104</tspan> commits · il y a 6 j</text>
+      <polyline points="710,150 722.5,150 735,150 747.5,150 760,150 772.5,150 785,150 797.5,150 810,150 822.5,150 835,116 847.5,136.85333333333332" fill="none" stroke="url(#tx)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <polygon points="710,150 710,150 722.5,150 735,150 747.5,150 760,150 772.5,150 785,150 797.5,150 810,150 822.5,150 835,116 847.5,136.85333333333332 847.5,150" fill="#3B82F6" fill-opacity=".12"/>
+      <text x="856" y="166" text-anchor="end" font-size="10.5" fill="#5D6B83">12 semaines</text>
+    </g><g>
+      <rect x="0.5" y="194.5" width="431" height="177" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity=".09"/>
+      <rect x="24" y="216" width="122.8" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
+      <text x="85.4" y="232" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">Infrastructure</text>
+      <text x="408" y="233" text-anchor="end" font-size="12" font-weight="600" fill="#60A5FA">github.com/LT-Elite ↗</text>
+      <text x="24" y="274" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">LT — site &amp; identité</text>
+      <text x="24" y="298" font-size="13" fill="#8C9BB4">Identité visuelle, page de l&apos;organisation et ce</text><text x="24" y="317" font-size="13" fill="#8C9BB4">site.</text>
+      <line x1="24" y1="328" x2="236" y2="328" stroke="#FFFFFF" stroke-opacity=".07"/>
+      <text x="24" y="352" font-size="12.5" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="700">4</tspan> commits · il y a 4 min</text>
+      <polyline points="262,344 274.5,344 287,344 299.5,344 312,344 324.5,344 337,344 349.5,344 362,344 374.5,344 387,344 399.5,310" fill="none" stroke="url(#tx)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <polygon points="262,344 262,344 274.5,344 287,344 299.5,344 312,344 324.5,344 337,344 349.5,344 362,344 374.5,344 387,344 399.5,310 399.5,344" fill="#3B82F6" fill-opacity=".12"/>
+      <text x="408" y="360" text-anchor="end" font-size="10.5" fill="#5D6B83">12 semaines</text>
+    </g><g>
+      <rect x="448.5" y="194.5" width="431" height="177" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity=".09"/>
+      <rect x="472" y="216" width="108.4" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
+      <text x="526.2" y="232" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">Site vitrine</text>
+      <text x="856" y="233" text-anchor="end" font-size="12" font-weight="600" fill="#60A5FA">tech-confort.store ↗</text>
+      <text x="472" y="274" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">Tech Confort</text>
+      <text x="472" y="298" font-size="13" fill="#8C9BB4">Site vitrine et prise de contact pour une entreprise</text><text x="472" y="317" font-size="13" fill="#8C9BB4">de services.</text>
+      <line x1="472" y1="328" x2="684" y2="328" stroke="#FFFFFF" stroke-opacity=".07"/>
+      <text x="472" y="352" font-size="12.5" fill="#8C9BB4"><tspan fill="#4ADE80">●</tspan> En production · stable</text>
+      
+    </g><g>
+      <rect x="0.5" y="388.5" width="431" height="177" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity=".09"/>
+      <rect x="24" y="410" width="94" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
+      <text x="71" y="426" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">E-commerce</text>
+      <text x="408" y="427" text-anchor="end" font-size="12" font-weight="600" fill="#60A5FA">techrider.fr ↗</text>
+      <text x="24" y="468" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">TechRider</text>
+      <text x="24" y="492" font-size="13" fill="#8C9BB4">Boutique en ligne avec paiement Stripe et suivi de</text><text x="24" y="511" font-size="13" fill="#8C9BB4">commande.</text>
+      <line x1="24" y1="522" x2="236" y2="522" stroke="#FFFFFF" stroke-opacity=".07"/>
+      <text x="24" y="546" font-size="12.5" fill="#8C9BB4"><tspan fill="#4ADE80">●</tspan> En production · stable</text>
+      
+    </g><g>
+      <rect x="448.5" y="388.5" width="431" height="177" rx="16" fill="url(#cta)" stroke="url(#tx)" stroke-opacity=".7"/>
+      <text x="472" y="440" font-size="12" font-weight="700" fill="#60A5FA" letter-spacing="2">UN PROJET ?</text>
+      <text x="472" y="476" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">On le construit, on l'héberge,</text>
+      <text x="472" y="504" font-size="21" font-weight="700" fill="url(#tx)" letter-spacing="-.4">on l'automatise.</text>
+      <text x="472" y="542" font-size="13" font-weight="600" fill="#E8EEF8">tech-confort.store ↗</text>
+    </g>
+</svg>
