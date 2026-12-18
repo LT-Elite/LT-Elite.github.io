@@ -113,17 +113,29 @@ ${cards}
 `;
 }
 
-export function stack() {
-  const items = [["TypeScript", "#3178C6"], ["Node.js", "#5FA04E"], ["Next.js", "#E8EEF8"], ["React", "#61DAFB"], ["Go", "#00ADD8"], ["MariaDB", "#C49A6C"], ["Redis", "#FF4438"], ["Docker", "#2496ED"], ["nginx", "#009639"], ["Proxmox", "#E57000"], ["Cloudflare", "#F38020"], ["GitHub Actions", "#2088FF"], ["Stripe", "#635BFF"], ["Discord API", "#5865F2"], ["Playwright", "#2EAD33"], ["Linux", "#FCC624"]];
-  const W = 880; let x = 0, y = 0, out = "";
-  for (const [n, c] of items) {
-    const w = Math.round(n.length * 7.15 + 44);
-    if (x + w > W) { x = 0; y += 52; }
-    out += `<rect x="${x + .5}" y="${y + .5}" width="${w - 1}" height="40" rx="12" fill="#0E1626" stroke="#FFFFFF" stroke-opacity=".09"/>
-      <circle cx="${x + 20}" cy="${y + 20.5}" r="4.5" fill="${c}"/><text x="${x + 33}" y="${y + 25.5}" font-size="13.5" font-weight="500" fill="#E8EEF8">${esc(n)}</text>`;
-    x += w + 10;
+// Stack : logos Simple Icons (data/stack.json) dans la couleur de la marque, éclaircie si trop sombre pour le fond.
+export function stack(items) {
+  const lum = (h) => { const n = parseInt(h.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255; };
+  const W = 880, RH = 46, GAP = 10, rows = [[]]; let used = 0;
+  for (const it of items) {                     // répartit en lignes, puis centre chaque ligne
+    const w = Math.round(it.name.length * 7.3 + 58);
+    if (used + w > W) { rows.push([]); used = 0; }
+    rows.at(-1).push({ ...it, w }); used += w + GAP;
   }
-  const H = y + 41;
+  let out = "";
+  rows.forEach((row, r) => {
+    let x = (W - row.reduce((s, it) => s + it.w + GAP, -GAP)) / 2; const y = r * (RH + GAP);
+    for (const it of row) {
+    const c = lum(it.hex) < 0.28 ? "#E8EEF8" : it.hex, w = it.w;
+    const icon = it.path
+      ? `<svg x="${x + 14}" y="${y + 13}" width="20" height="20" viewBox="0 0 24 24"><path fill="${c}" d="${it.path}"/></svg>`
+      : `<circle cx="${x + 24}" cy="${y + 23}" r="6" fill="${c}"/>`;
+    out += `<g><title>${esc(it.name)}</title><rect x="${x + .5}" y="${y + .5}" width="${w - 1}" height="${RH - 1}" rx="13" fill="${c}" fill-opacity=".07" stroke="${c}" stroke-opacity=".28"/>
+      ${icon}<text x="${x + 44}" y="${y + 28.5}" font-size="14" font-weight="600" fill="#E8EEF8">${esc(it.name)}</text></g>`;
+    x += w + GAP;
+    }
+  });
+  const H = rows.length * (RH + GAP) - GAP;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${F}">${out}</svg>\n`;
 }
 
