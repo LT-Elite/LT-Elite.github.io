@@ -83,10 +83,14 @@ export function projects(list) {
     const desc = wrap(p.description, 60, 2).map((l, k) => `<text x="${x + 24}" y="${y + 104 + k * 19}" font-size="13" fill="#8C9BB4">${esc(l)}</text>`).join("");
     const status = p.recent > 0 ? `<tspan fill="#E8EEF8" font-weight="700">${nf(p.recent)}</tspan> commits en 12 sem. · ${esc(ago(p.lastCommit))}` : `<tspan fill="#4ADE80">●</tspan> En production · stable`;
     const tw = Math.max(64, esc(p.category).length * 7.2 + 22);
+    const LC = { TypeScript: "#3178C6", JavaScript: "#F1E05A", Go: "#00ADD8", Python: "#3572A5", HTML: "#E34C26", CSS: "#663399", Shell: "#89E051", Kotlin: "#A97BFF", Java: "#B07219" };
+    const lang = (p.languages || []).find((l) => LC[l]) || (p.languages || [])[0];
+    const langSvg = lang ? `<circle cx="${x + 24 + tw + 16}" cy="${y + 34}" r="4.5" fill="${LC[lang] || "#8C9BB4"}"/><text x="${x + 24 + tw + 26}" y="${y + 38.5}" font-size="12" fill="#AEBBD3">${esc(lang)}</text>` : "";
     return `<g>
       <rect x="${x + .5}" y="${y + .5}" width="${CW - 1}" height="${CH - 1}" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity=".09"/>
       <rect x="${x + 24}" y="${y + 22}" width="${tw}" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
       <text x="${x + 24 + tw / 2}" y="${y + 38}" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">${esc(p.category)}</text>
+      ${langSvg}
       ${p.url ? `<text x="${x + CW - 24}" y="${y + 39}" text-anchor="end" font-size="12" font-weight="600" fill="#60A5FA">${esc(p.url.replace(/^https?:\/\//, "").replace(/\/$/, ""))} ↗</text>` : ""}
       <text x="${x + 24}" y="${y + 80}" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">${esc(p.label)}</text>
       ${desc}

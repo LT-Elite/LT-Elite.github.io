@@ -140,6 +140,7 @@ const out = {
     projects: projects.filter((p) => p.commits > 0).length,
     contributors: authors.size,
     last30: days.slice(-30).reduce((s, d) => s + d.count, 0),
+    streak: (() => { let n = 0, i = days.length - 1; if (i >= 0 && days[i].count === 0) i--; for (; i >= 0 && days[i].count > 0; i--) n++; return n; })(),
   },
   days,
   projects,
@@ -170,13 +171,17 @@ function card(o) {
     cells += `<rect x="${cx}" y="${cy}" width="${S}" height="${S}" rx="3" fill="${col(d.count)}"><title>${d.count} commits · ${d.date}</title></rect>`;
   });
   const stat = (lx, n, l) => `<text x="${lx}" y="104" font-size="30" font-weight="800" fill="#F1F5FB" letter-spacing="-1">${nf(n)}</text><text x="${lx}" y="126" font-size="12.5" fill="#8C9BB4">${x(l)}</text>`;
+  // fil : photo et nom de l'auteur (membre humain seulement), projet, ancienneté ; message seulement s'il est public
   const feed = o.recent.slice(0, 6).map((c, i) => {
-    const y = 74 + i * 42;
-    const msg = c.message || "Commit privé";
-    const short = msg.length > 46 ? msg.slice(0, 45) + "…" : msg;
-    return `<circle cx="514" cy="${y + 2}" r="4" fill="${i === 0 ? "#22C55E" : "#2F6FE6"}"/>
-      <text x="530" y="${y + 7}" font-size="13.5" fill="${c.message ? "#E8EEF8" : "#8C9BB4"}" ${c.message ? "" : 'font-style="italic"'}>${x(short)}</text>
-      <text x="530" y="${y + 25}" font-size="11.5" fill="#5D6B83"><tspan fill="#93C5FD">${x(c.project)}</tspan>  ·  ${x(ago(c.date))}</text>`;
+    const y = 74 + i * 42, who = people.get(c.author);
+    const msg = c.message || `Nouveau commit sur ${c.project}`;
+    const short = msg.length > 44 ? msg.slice(0, 43) + "…" : msg;
+    const pic = who?.avatar
+      ? `<clipPath id="fa${i}"><circle cx="520" cy="${y + 10}" r="13"/></clipPath><image href="${who.avatar}" x="507" y="${y - 3}" width="26" height="26" clip-path="url(#fa${i})"/><circle cx="520" cy="${y + 10}" r="13" fill="none" stroke="${i === 0 ? "#22C55E" : "#2F6FE6"}" stroke-width="1.5"/>`
+      : `<circle cx="520" cy="${y + 10}" r="13" fill="#141C2E" stroke="#2F6FE6" stroke-width="1.5"/><text x="520" y="${y + 14}" text-anchor="middle" font-size="10" font-weight="800" fill="#93C5FD">LT</text>`;
+    return `${pic}
+      <text x="542" y="${y + 7}" font-size="13.5" fill="#E8EEF8">${x(short)}</text>
+      <text x="542" y="${y + 25}" font-size="11.5" fill="#5D6B83">${who ? `<tspan fill="#E8EEF8">${x(who.name)}</tspan>  ·  ` : ""}<tspan fill="#93C5FD">${x(c.project)}</tspan>  ·  ${x(ago(c.date))}</text>`;
   }).join("");
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${F}">
   <defs>
@@ -192,13 +197,14 @@ function card(o) {
   <text x="118" y="43" font-size="12.5" fill="#5D6B83">en direct · ${x(new Date(o.generatedAt).toLocaleString("fr-FR", { timeZone: "Europe/Paris", dateStyle: "short", timeStyle: "short" }))}</text>
   ${stat(32, o.totals.commits, "commits · 6 mois")}${stat(180, o.totals.last30, "commits · 30 jours")}${stat(330, o.totals.activeDays, "jours actifs")}
   ${cells}
-  <text x="32" y="${Y0 + 7 * (S + G) + 22}" font-size="11.5" fill="#5D6B83">26 dernières semaines</text>
+  <text x="32" y="${Y0 + 7 * (S + G) + 22}" font-size="11.5" fill="#5D6B83">26 dernières semaines${o.totals.streak > 1 ? `  ·  <tspan fill="#4ADE80">🔥 ${o.totals.streak} jours d'affilée</tspan>` : ""}</text>
   <line x1="484" y1="32" x2="484" y2="${H - 32}" stroke="#FFFFFF" stroke-opacity=".08"/>
   <text x="508" y="43" font-size="14" font-weight="700" fill="#F1F5FB">Derniers commits</text>
   ${feed}
 </svg>
 `;
 }
+const people = new Map(team.map((m) => [m.login, m]));
 const R = new URL("../assets/readme/", import.meta.url);
 await mkdir(R, { recursive: true });
 const markB64 = (await readFile(new URL("../assets/mark-240.png", import.meta.url))).toString("base64");

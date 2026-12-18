@@ -1,12 +1,13 @@
 {
- "generatedAt": "2026-12-18T16:26:05.606Z",
+ "generatedAt": "2026-12-18T16:44:21.102Z",
  "windowDays": 182,
  "totals": {
-  "commits": 3425,
+  "commits": 3427,
   "activeDays": 80,
   "projects": 7,
   "contributors": 5,
-  "last30": 773
+  "last30": 775,
+  "streak": 5
  },
  "days": [
   {
@@ -739,7 +740,7 @@
   },
   {
    "date": "2026-12-18",
-   "count": 8
+   "count": 10
   }
  ],
  "projects": [
@@ -904,8 +905,8 @@
    "category": "Labo",
    "url": null,
    "description": "Laboratoire de balistique de la roulette : suivi vidéo de la bille, physique et roue 3D (Electron + Python).",
-   "commits": 4,
-   "lastCommit": "2026-12-18T16:20:33Z",
+   "commits": 6,
+   "lastCommit": "2026-12-18T16:39:29Z",
    "languages": [
     "Python"
    ],
@@ -921,9 +922,9 @@
     0,
     0,
     0,
-    4
+    6
    ],
-   "recent": 4
+   "recent": 6
   },
   {
    "label": "Tech Confort",
@@ -963,6 +964,22 @@
   }
  ],
  "recent": [
+  {
+   "project": "RouletteForge",
+   "category": "Labo",
+   "date": "2026-12-18T16:39:29Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
+  },
+  {
+   "project": "RouletteForge",
+   "category": "Labo",
+   "date": "2026-12-18T16:37:31Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
+  },
   {
    "project": "RouletteForge",
    "category": "Labo",
@@ -1266,22 +1283,6 @@
    "author": "kappalegoat",
    "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
    "message": null
-  },
-  {
-   "project": "ClipForge",
-   "category": "IA · Vidéo",
-   "date": "2026-12-17T09:36:54Z",
-   "author": "mathmaff",
-   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
-   "message": null
-  },
-  {
-   "project": "ClipForge",
-   "category": "IA · Vidéo",
-   "date": "2026-12-17T08:49:39Z",
-   "author": "mathmaff",
-   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
-   "message": null
   }
  ],
  "team": [
@@ -1289,8 +1290,8 @@
    "login": "mathmaff",
    "name": "Mathmaff",
    "url": "https://github.com/mathmaff",
-   "commits90": 1626,
-   "last": "2026-12-18T16:20:33Z"
+   "commits90": 1628,
+   "last": "2026-12-18T16:39:29Z"
   },
   {
    "login": "kappalegoat",
