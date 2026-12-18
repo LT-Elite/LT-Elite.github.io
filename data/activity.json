@@ -1,246 +1,14 @@
 {
- "generatedAt": "2026-10-21T03:44:14.596Z",
+ "generatedAt": "2026-12-18T16:26:05.606Z",
  "windowDays": 182,
  "totals": {
-  "commits": 1046,
-  "activeDays": 42,
-  "projects": 3,
-  "contributors": 2,
-  "last30": 902
+  "commits": 3425,
+  "activeDays": 80,
+  "projects": 7,
+  "contributors": 5,
+  "last30": 773
  },
  "days": [
-  {
-   "date": "2026-04-22",
-   "count": 0
-  },
-  {
-   "date": "2026-04-23",
-   "count": 0
-  },
-  {
-   "date": "2026-04-24",
-   "count": 0
-  },
-  {
-   "date": "2026-04-25",
-   "count": 0
-  },
-  {
-   "date": "2026-04-26",
-   "count": 0
-  },
-  {
-   "date": "2026-04-27",
-   "count": 0
-  },
-  {
-   "date": "2026-04-28",
-   "count": 20
-  },
-  {
-   "date": "2026-04-29",
-   "count": 8
-  },
-  {
-   "date": "2026-04-30",
-   "count": 0
-  },
-  {
-   "date": "2026-05-01",
-   "count": 0
-  },
-  {
-   "date": "2026-05-02",
-   "count": 0
-  },
-  {
-   "date": "2026-05-03",
-   "count": 0
-  },
-  {
-   "date": "2026-05-04",
-   "count": 0
-  },
-  {
-   "date": "2026-05-05",
-   "count": 0
-  },
-  {
-   "date": "2026-05-06",
-   "count": 0
-  },
-  {
-   "date": "2026-05-07",
-   "count": 0
-  },
-  {
-   "date": "2026-05-08",
-   "count": 0
-  },
-  {
-   "date": "2026-05-09",
-   "count": 0
-  },
-  {
-   "date": "2026-05-10",
-   "count": 0
-  },
-  {
-   "date": "2026-05-11",
-   "count": 0
-  },
-  {
-   "date": "2026-05-12",
-   "count": 0
-  },
-  {
-   "date": "2026-05-13",
-   "count": 0
-  },
-  {
-   "date": "2026-05-14",
-   "count": 0
-  },
-  {
-   "date": "2026-05-15",
-   "count": 0
-  },
-  {
-   "date": "2026-05-16",
-   "count": 0
-  },
-  {
-   "date": "2026-05-17",
-   "count": 0
-  },
-  {
-   "date": "2026-05-18",
-   "count": 0
-  },
-  {
-   "date": "2026-05-19",
-   "count": 0
-  },
-  {
-   "date": "2026-05-20",
-   "count": 2
-  },
-  {
-   "date": "2026-05-21",
-   "count": 0
-  },
-  {
-   "date": "2026-05-22",
-   "count": 0
-  },
-  {
-   "date": "2026-05-23",
-   "count": 0
-  },
-  {
-   "date": "2026-05-24",
-   "count": 0
-  },
-  {
-   "date": "2026-05-25",
-   "count": 0
-  },
-  {
-   "date": "2026-05-26",
-   "count": 0
-  },
-  {
-   "date": "2026-05-27",
-   "count": 0
-  },
-  {
-   "date": "2026-05-28",
-   "count": 0
-  },
-  {
-   "date": "2026-05-29",
-   "count": 0
-  },
-  {
-   "date": "2026-05-30",
-   "count": 0
-  },
-  {
-   "date": "2026-05-31",
-   "count": 0
-  },
-  {
-   "date": "2026-06-01",
-   "count": 0
-  },
-  {
-   "date": "2026-06-02",
-   "count": 0
-  },
-  {
-   "date": "2026-06-03",
-   "count": 0
-  },
-  {
-   "date": "2026-06-04",
-   "count": 0
-  },
-  {
-   "date": "2026-06-05",
-   "count": 0
-  },
-  {
-   "date": "2026-06-06",
-   "count": 0
-  },
-  {
-   "date": "2026-06-07",
-   "count": 0
-  },
-  {
-   "date": "2026-06-08",
-   "count": 0
-  },
-  {
-   "date": "2026-06-09",
-   "count": 0
-  },
-  {
-   "date": "2026-06-10",
-   "count": 0
-  },
-  {
-   "date": "2026-06-11",
-   "count": 0
-  },
-  {
-   "date": "2026-06-12",
-   "count": 0
-  },
-  {
-   "date": "2026-06-13",
-   "count": 0
-  },
-  {
-   "date": "2026-06-14",
-   "count": 0
-  },
-  {
-   "date": "2026-06-15",
-   "count": 0
-  },
-  {
-   "date": "2026-06-16",
-   "count": 0
-  },
-  {
-   "date": "2026-06-17",
-   "count": 0
-  },
-  {
-   "date": "2026-06-18",
-   "count": 0
-  },
   {
    "date": "2026-06-19",
    "count": 4
@@ -703,27 +471,27 @@
   },
   {
    "date": "2026-10-12",
-   "count": 204
+   "count": 222
   },
   {
    "date": "2026-10-13",
-   "count": 87
+   "count": 209
   },
   {
    "date": "2026-10-14",
-   "count": 264
+   "count": 392
   },
   {
    "date": "2026-10-15",
-   "count": 10
+   "count": 73
   },
   {
    "date": "2026-10-16",
-   "count": 6
+   "count": 42
   },
   {
    "date": "2026-10-17",
-   "count": 0
+   "count": 11
   },
   {
    "date": "2026-10-18",
@@ -735,46 +503,357 @@
   },
   {
    "date": "2026-10-20",
-   "count": 4
+   "count": 5
   },
   {
    "date": "2026-10-21",
-   "count": 30
+   "count": 112
+  },
+  {
+   "date": "2026-10-22",
+   "count": 127
+  },
+  {
+   "date": "2026-10-23",
+   "count": 36
+  },
+  {
+   "date": "2026-10-24",
+   "count": 13
+  },
+  {
+   "date": "2026-10-25",
+   "count": 0
+  },
+  {
+   "date": "2026-10-26",
+   "count": 0
+  },
+  {
+   "date": "2026-10-27",
+   "count": 14
+  },
+  {
+   "date": "2026-10-28",
+   "count": 78
+  },
+  {
+   "date": "2026-10-29",
+   "count": 100
+  },
+  {
+   "date": "2026-10-30",
+   "count": 129
+  },
+  {
+   "date": "2026-10-31",
+   "count": 0
+  },
+  {
+   "date": "2026-11-01",
+   "count": 0
+  },
+  {
+   "date": "2026-11-02",
+   "count": 83
+  },
+  {
+   "date": "2026-11-03",
+   "count": 8
+  },
+  {
+   "date": "2026-11-04",
+   "count": 102
+  },
+  {
+   "date": "2026-11-05",
+   "count": 48
+  },
+  {
+   "date": "2026-11-06",
+   "count": 59
+  },
+  {
+   "date": "2026-11-07",
+   "count": 16
+  },
+  {
+   "date": "2026-11-08",
+   "count": 78
+  },
+  {
+   "date": "2026-11-09",
+   "count": 122
+  },
+  {
+   "date": "2026-11-10",
+   "count": 10
+  },
+  {
+   "date": "2026-11-11",
+   "count": 152
+  },
+  {
+   "date": "2026-11-12",
+   "count": 0
+  },
+  {
+   "date": "2026-11-13",
+   "count": 0
+  },
+  {
+   "date": "2026-11-14",
+   "count": 0
+  },
+  {
+   "date": "2026-11-15",
+   "count": 0
+  },
+  {
+   "date": "2026-11-16",
+   "count": 0
+  },
+  {
+   "date": "2026-11-17",
+   "count": 0
+  },
+  {
+   "date": "2026-11-18",
+   "count": 0
+  },
+  {
+   "date": "2026-11-19",
+   "count": 0
+  },
+  {
+   "date": "2026-11-20",
+   "count": 0
+  },
+  {
+   "date": "2026-11-21",
+   "count": 3
+  },
+  {
+   "date": "2026-11-22",
+   "count": 0
+  },
+  {
+   "date": "2026-11-23",
+   "count": 0
+  },
+  {
+   "date": "2026-11-24",
+   "count": 0
+  },
+  {
+   "date": "2026-11-25",
+   "count": 0
+  },
+  {
+   "date": "2026-11-26",
+   "count": 292
+  },
+  {
+   "date": "2026-11-27",
+   "count": 12
+  },
+  {
+   "date": "2026-11-28",
+   "count": 26
+  },
+  {
+   "date": "2026-11-29",
+   "count": 54
+  },
+  {
+   "date": "2026-11-30",
+   "count": 15
+  },
+  {
+   "date": "2026-12-01",
+   "count": 14
+  },
+  {
+   "date": "2026-12-02",
+   "count": 17
+  },
+  {
+   "date": "2026-12-03",
+   "count": 9
+  },
+  {
+   "date": "2026-12-04",
+   "count": 20
+  },
+  {
+   "date": "2026-12-05",
+   "count": 15
+  },
+  {
+   "date": "2026-12-06",
+   "count": 1
+  },
+  {
+   "date": "2026-12-07",
+   "count": 8
+  },
+  {
+   "date": "2026-12-08",
+   "count": 16
+  },
+  {
+   "date": "2026-12-09",
+   "count": 42
+  },
+  {
+   "date": "2026-12-10",
+   "count": 44
+  },
+  {
+   "date": "2026-12-11",
+   "count": 45
+  },
+  {
+   "date": "2026-12-12",
+   "count": 51
+  },
+  {
+   "date": "2026-12-13",
+   "count": 0
+  },
+  {
+   "date": "2026-12-14",
+   "count": 1
+  },
+  {
+   "date": "2026-12-15",
+   "count": 14
+  },
+  {
+   "date": "2026-12-16",
+   "count": 28
+  },
+  {
+   "date": "2026-12-17",
+   "count": 38
+  },
+  {
+   "date": "2026-12-18",
+   "count": 8
   }
  ],
  "projects": [
+  {
+   "label": "Ankora",
+   "category": "Application",
+   "url": null,
+   "description": "Application en Go avec cockpit de bureau, panneau web et appli mobile, livrée en versions suivies.",
+   "commits": 1529,
+   "lastCommit": "2026-11-11T23:17:07Z",
+   "languages": [
+    "Go"
+   ],
+   "weeks": [
+    0,
+    0,
+    367,
+    182,
+    315,
+    262,
+    403,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "recent": 1529
+  },
   {
    "label": "Le Baiser de la Mariée",
    "category": "E-commerce",
    "url": "https://lebaiserdelamariee.com",
    "description": "Boutique en ligne de robes de mariée : catalogue, paiement sécurisé, espace client et atelier.",
-   "commits": 935,
-   "lastCommit": "2026-10-21T03:10:20Z",
+   "commits": 996,
+   "lastCommit": "2026-10-28T00:16:27Z",
    "languages": [
     "TypeScript"
    ],
    "weeks": [
-    8,
-    1,
-    3,
-    9,
-    0,
-    4,
     11,
+    91,
+    626,
+    98,
+    20,
     0,
-    47,
-    50,
-    570,
-    124
-   ]
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "recent": 846
+  },
+  {
+   "label": "ClipForge",
+   "category": "IA · Vidéo",
+   "url": null,
+   "description": "Clipping automatisé par IA : des streams aux Shorts 9:16 publiés sur TikTok, YouTube et Instagram.",
+   "commits": 438,
+   "lastCommit": "2026-12-18T10:38:42Z",
+   "languages": [
+    "Python"
+   ],
+   "weeks": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    160,
+    116,
+    162
+   ],
+   "recent": 438
   },
   {
    "label": "Praetorian",
    "category": "Bot Discord",
    "url": "https://praetorian.lelite.ovh",
    "description": "Bot Discord de modération et de gestion de communauté, avec tableau de bord web.",
-   "commits": 104,
-   "lastCommit": "2026-10-14T21:09:37Z",
+   "commits": 400,
+   "lastCommit": "2026-11-26T11:22:38Z",
+   "languages": [
+    "JavaScript"
+   ],
+   "weeks": [
+    0,
+    0,
+    104,
+    5,
+    0,
+    0,
+    0,
+    0,
+    291,
+    0,
+    0,
+    0
+   ],
+   "recent": 400
+  },
+  {
+   "label": "Shield",
+   "category": "Sécurité",
+   "url": null,
+   "description": "Notre anti-DDoS maison : détection, défis navigateur et bascule automatique devant nos sites.",
+   "commits": 46,
+   "lastCommit": "2026-12-17T10:12:00Z",
    "languages": [
     "JavaScript"
    ],
@@ -784,24 +863,25 @@
     0,
     0,
     0,
+    8,
+    10,
     0,
+    4,
     0,
-    0,
-    0,
-    0,
-    76,
-    28
-   ]
+    23,
+    1
+   ],
+   "recent": 46
   },
   {
-   "label": "Identité & outils",
-   "category": "Infrastructure",
+   "label": "SkinForge",
+   "category": "Outil 3D",
    "url": null,
-   "description": "Identité visuelle, page de l'organisation et outils internes.",
-   "commits": 7,
-   "lastCommit": "2026-10-21T03:35:26Z",
+   "description": "Générateur local de skins et vêtements pour s&box, piloté par Blender, sans IA ni cloud.",
+   "commits": 12,
+   "lastCommit": "2026-12-18T12:04:43Z",
    "languages": [
-    "HTML"
+    "Python"
    ],
    "weeks": [
     0,
@@ -815,30 +895,59 @@
     0,
     0,
     0,
-    7
-   ]
+    12
+   ],
+   "recent": 12
+  },
+  {
+   "label": "RouletteForge",
+   "category": "Labo",
+   "url": null,
+   "description": "Laboratoire de balistique de la roulette : suivi vidéo de la bille, physique et roue 3D (Electron + Python).",
+   "commits": 4,
+   "lastCommit": "2026-12-18T16:20:33Z",
+   "languages": [
+    "Python"
+   ],
+   "weeks": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4
+   ],
+   "recent": 4
   },
   {
    "label": "Tech Confort",
    "category": "Entreprise",
-   "url": "https://tech-confort.store",
+   "url": "https://tech-confort.site",
    "description": "Notre entreprise de maintenance informatique, dépannage et sites web.",
    "commits": 0,
    "lastCommit": null,
    "languages": [
     "TypeScript"
-   ]
+   ],
+   "recent": 0
   },
   {
-   "label": "Projets internes",
-   "category": "Interne",
+   "label": "AnoCrypt",
+   "category": "Projet",
    "url": null,
-   "description": "Outils et projets en cours, non publics.",
+   "description": "Projet en cours.",
    "commits": 0,
    "lastCommit": null,
    "languages": [
     "TypeScript"
-   ]
+   ],
+   "recent": 0
   },
   {
    "label": "TechRider",
@@ -849,329 +958,367 @@
    "lastCommit": null,
    "languages": [
     "TypeScript"
-   ]
+   ],
+   "recent": 0
   }
  ],
  "recent": [
   {
-   "project": "Identité & outils",
-   "category": "Infrastructure",
-   "date": "2026-10-21T03:35:26Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Pied de page : monogramme LT seul"
+   "project": "RouletteForge",
+   "category": "Labo",
+   "date": "2026-12-18T16:20:33Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Identité & outils",
-   "category": "Infrastructure",
-   "date": "2026-10-21T03:34:36Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "README d organisation : en-tête animé, activité en direct, projets et stack"
+   "project": "RouletteForge",
+   "category": "Labo",
+   "date": "2026-12-18T16:07:37Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Identité & outils",
-   "category": "Infrastructure",
-   "date": "2026-10-21T03:33:56Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Visuels SVG du README : en-tête animé, activité, projets, stack"
+   "project": "RouletteForge",
+   "category": "Labo",
+   "date": "2026-12-18T16:02:53Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Identité & outils",
-   "category": "Infrastructure",
-   "date": "2026-10-21T03:29:28Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Modèle de CI ••• pour les nouveaux dépôts, lien vers le site, retrait d AutoRain"
+   "project": "RouletteForge",
+   "category": "Labo",
+   "date": "2026-12-18T15:52:28Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Identité & outils",
-   "category": "Infrastructure",
-   "date": "2026-10-21T03:27:54Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Site de présentation LT avec activité en direct"
+   "project": "SkinForge",
+   "category": "Outil 3D",
+   "date": "2026-12-18T12:04:43Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T03:10:20Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Maintenance de l'infrastructure"
+   "project": "SkinForge",
+   "category": "Outil 3D",
+   "date": "2026-12-18T10:52:17Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Identité & outils",
-   "category": "Infrastructure",
-   "date": "2026-10-21T03:05:56Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Nouvelle bannière et avatar LT, lien vers tech-confort.store"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-18T10:38:42Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Identité & outils",
-   "category": "Infrastructure",
-   "date": "2026-10-21T03:00:39Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Profil de l organisation et identité visuelle LT ÉLITE"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-18T00:15:25Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T02:38:23Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Maintenance de l'infrastructure"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T22:53:27Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T02:27:13Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Maintenance de l'infrastructure"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T21:32:02Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T02:13:01Z",
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T21:21:46Z",
    "author": "kappalegoat",
    "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Fusion d'une branche de travail"
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T02:11:58Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Correctif de sécurité"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T21:15:13Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T01:42:02Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Maintenance de l'infrastructure"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T20:53:45Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T01:42:02Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Correctif de sécurité"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T20:27:59Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T01:42:02Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Fusion d'une branche de travail"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T19:48:24Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T01:40:50Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Maintenance de l'infrastructure"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T19:39:35Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T01:30:37Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Maintenance de l'infrastructure"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T19:28:06Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T01:16:23Z",
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T17:58:04Z",
    "author": "kappalegoat",
    "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Maintenance de l'infrastructure"
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T01:14:20Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Maintenance de l'infrastructure"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T17:56:02Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T01:13:22Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Maintenance de l'infrastructure"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T17:53:37Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T00:59:51Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "merge: v3/tryon-cutouts (necklace and crown cut-outs with anchors, seed CLI, dry-run)"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T17:51:53Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T00:57:51Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "docs(tryon): seed CLI commands with the runtime env"
+   "project": "SkinForge",
+   "category": "Outil 3D",
+   "date": "2026-12-17T16:53:14Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T00:57:44Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Maintenance de l'infrastructure"
+   "project": "SkinForge",
+   "category": "Outil 3D",
+   "date": "2026-12-17T16:52:29Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T00:57:24Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "feat(tryon): body zones in one config — ears (pair or single ear cuff), neck, head, hair"
+   "project": "SkinForge",
+   "category": "Outil 3D",
+   "date": "2026-12-17T16:31:46Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T00:57:24Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "feat(tryon): /essayer tabs per body zone, « Essayer » only for wearable kinds, notice for a jewel not yet e…"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T16:21:09Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T00:57:24Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Maintenance de l'infrastructure"
+   "project": "SkinForge",
+   "category": "Outil 3D",
+   "date": "2026-12-17T16:17:11Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T00:57:24Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Maintenance de l'infrastructure"
+   "project": "SkinForge",
+   "category": "Outil 3D",
+   "date": "2026-12-17T16:04:15Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T00:57:24Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "docs(tryon): body zones, one config, what is not done and why"
+   "project": "SkinForge",
+   "category": "Outil 3D",
+   "date": "2026-12-17T15:48:55Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T00:51:32Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "fix(replay): a click on a native picker (date, select, file, slider) or its label is not a dead click"
+   "project": "SkinForge",
+   "category": "Outil 3D",
+   "date": "2026-12-17T15:42:14Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-21T00:51:23Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "feat(tryon): necklace and crown cut-outs with anchors, seed and dry-run apply script"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T15:37:54Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-20T13:44:51Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "fix(csp): allow ad.doubleclick.net (img, connect) for the Google Ads conversion collect"
+   "project": "SkinForge",
+   "category": "Outil 3D",
+   "date": "2026-12-17T15:36:15Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-20T13:44:51Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "fix(db): raise the shared pool limit from 2 to 4"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T13:29:58Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-20T13:44:51Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Correctif de sécurité"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T12:39:00Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-20T13:44:39Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "fix(commerce): stale basket cookie reads as an empty basket instead of a 400"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T11:50:47Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-16T15:10:30Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Maintenance de l'infrastructure"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T11:06:37Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-16T14:55:53Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "merge: v3/tryon-quality (far earring hidden behind the real cheek, lobe 5 mm lower; real-video lab)"
+   "project": "SkinForge",
+   "category": "Outil 3D",
+   "date": "2026-12-17T10:40:41Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-16T13:35:39Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "fix(tryon): hide the far earring behind the visitor's real cheek, hang it 5 mm lower"
+   "project": "SkinForge",
+   "category": "Outil 3D",
+   "date": "2026-12-17T10:15:52Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-16T13:14:22Z",
+   "project": "Shield",
+   "category": "Sécurité",
+   "date": "2026-12-17T10:12:00Z",
    "author": "kappalegoat",
    "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Maintenance de l'infrastructure"
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-16T13:00:09Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "Fusion d'une branche de travail"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T09:36:54Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
   },
   {
-   "project": "Le Baiser de la Mariée",
-   "category": "E-commerce",
-   "date": "2026-10-16T12:51:38Z",
-   "author": "kappalegoat",
-   "avatar": "https://avatars.githubusercontent.com/u/221851136?v=4&s=64",
-   "message": "fix(ops): a request the browser cancelled is not an upstream error"
+   "project": "ClipForge",
+   "category": "IA · Vidéo",
+   "date": "2026-12-17T08:49:39Z",
+   "author": "mathmaff",
+   "avatar": "https://avatars.githubusercontent.com/u/151248159?v=4&s=64",
+   "message": null
+  }
+ ],
+ "team": [
+  {
+   "login": "mathmaff",
+   "name": "Mathmaff",
+   "url": "https://github.com/mathmaff",
+   "commits90": 1626,
+   "last": "2026-12-18T16:20:33Z"
+  },
+  {
+   "login": "kappalegoat",
+   "name": "Jack H",
+   "url": "https://github.com/kappalegoat",
+   "commits90": 1536,
+   "last": "2026-12-17T21:21:46Z"
+  },
+  {
+   "login": "Curl2z",
+   "name": "Curl2z",
+   "url": "https://github.com/Curl2z",
+   "commits90": 99,
+   "last": "2026-12-16T20:29:10Z"
+  },
+  {
+   "login": "romainred1825",
+   "name": "romainred1825",
+   "url": "https://github.com/romainred1825",
+   "commits90": 50,
+   "last": "2026-12-16T19:44:09Z"
+  },
+  {
+   "login": "HumanQueen",
+   "name": "HumanQueen",
+   "url": "https://github.com/HumanQueen",
+   "commits90": 0,
+   "last": null
   }
  ]
 }

@@ -34,7 +34,7 @@
   <text class="in d1" x="410" y="194" font-size="58" font-weight="800" fill="url(#tx)" letter-spacing="-2">Automate.<tspan class="caret" fill="#60A5FA" font-weight="300">|</tspan></text>
   <g class="in d2">
     <circle class="live" cx="422" cy="226" r="5" fill="#22C55E"/><circle cx="422" cy="226" r="5" fill="#22C55E"/>
-    <text x="436" y="231" font-size="14" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="600">902</tspan> commits ces 30 derniers jours</text>
+    <text x="436" y="231" font-size="14" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="600">773</tspan> commits ces 30 derniers jours</text>
   </g>
   <text class="in d3" x="414" y="258" font-size="13" fill="#5D6B83">Maintenance informatique  ·  Sites web  ·  Bots  ·  Infrastructure</text>
 </g>

@@ -3,7 +3,7 @@
 // Usage : GH_TOKEN=<jeton lecture seule> node scripts/build-activity.mjs
 // Ne publie jamais de nom de dépôt privé : seulement le nom public défini dans data/projects.json.
 import { readFile, writeFile, mkdir } from "node:fs/promises";
-import { hero, projects as projectsSvg, stack, spotlight, pillars } from "./readme-svg.mjs";
+import { hero, projects as projectsSvg, stack, spotlight, pillars, team as teamSvg } from "./readme-svg.mjs";
 
 const ORG = process.env.ORG || "LT-Elite";
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
@@ -56,14 +56,13 @@ const dayCount = new Map();
 const byProject = new Map();
 const recent = [];
 const authors = new Set();
+const byAuthor = new Map(); // commits des 90 derniers jours par membre
 
 for (const repo of repos) {
   let meta = cfg[repo.name];
   if (meta?.hidden) continue;                                   // exclu totalement
-  if (!meta && (repo.topics || []).includes(SHOWCASE)) {        // nouveau dépôt rendu public par topic
-    meta = { label: pretty(repo.name), category: "Projet", url: repo.homepage || null, description: repo.description || "", showMessages: false };
-  }
-  meta ||= { label: "Projets internes", category: "Interne", url: null, description: "Outils et projets en cours, non publics.", showMessages: false };
+  // nouveau dépôt : affiché tout seul avec sa description GitHub, messages de commit privés (hidden=true pour l'exclure)
+  meta ||= { label: pretty(repo.name), category: "Projet", url: repo.homepage || null, description: repo.description || "Projet en cours.", showMessages: false };
   let commits = [];
   try {
     commits = await gh(`/repos/${ORG}/${repo.name}/commits?sha=${encodeURIComponent(repo.default_branch)}&since=${since.toISOString()}`);
@@ -80,8 +79,11 @@ for (const repo of repos) {
     const wk = Math.floor((Date.now() - new Date(date)) / (7 * 864e5));
     if (wk < 12) { p.weeks ||= Array(12).fill(0); p.weeks[11 - wk]++; }
     if (!p.lastCommit || date > p.lastCommit) p.lastCommit = date;
-    const login = c.author?.login || null;
-    if (login) authors.add(login);
+    const login = c.author?.type === "Bot" ? null : c.author?.login || null;
+    if (login) {
+      authors.add(login);
+      if (wk < 13) { const a = byAuthor.get(login) || { commits: 0, last: null }; a.commits++; if (!a.last || date > a.last) a.last = date; byAuthor.set(login, a); }
+    }
     recent.push({
       project: meta.label,
       category: meta.category,
@@ -100,9 +102,28 @@ for (let t = since.getTime(); t <= Date.now(); t += 864e5) {
   days.push({ date: d, count: dayCount.get(d) || 0 });
 }
 recent.sort((a, b) => (a.date < b.date ? 1 : -1));
+// classés par activité récente (12 semaines), puis par total sur 6 mois
+const recentSum = (p) => (p.weeks || []).reduce((s, n) => s + n, 0);
 const projects = [...byProject.values()]
-  .map((p) => ({ ...p, languages: [...p.languages] }))
-  .sort((a, b) => b.commits - a.commits);
+  .map((p) => ({ ...p, languages: [...p.languages], recent: recentSum(p) }))
+  .sort((a, b) => b.recent - a.recent || b.commits - a.commits);
+
+// Équipe : membres de l'organisation (sinon les auteurs des commits), avatars à jour à chaque passage
+let logins;
+try { logins = (await gh(`/orgs/${ORG}/members`)).filter((m) => m.type !== "Bot").map((m) => m.login); }
+catch (e) { console.warn(`membres indisponibles (${e.message}) : auteurs des commits`); logins = [...authors]; }
+const team = [];
+for (const login of logins) {
+  const [u] = await gh(`/users/${login}`).catch(() => [{}]);
+  let avatar = null;
+  try {
+    const r = await fetch(`https://avatars.githubusercontent.com/u/${u.id}?s=160`);
+    if (r.ok) avatar = `data:${r.headers.get("content-type") || "image/png"};base64,${Buffer.from(await r.arrayBuffer()).toString("base64")}`;
+  } catch {}
+  const a = byAuthor.get(login) || { commits: 0, last: null };
+  team.push({ login, name: u.name || login, avatar, url: u.html_url || `https://github.com/${login}`, commits90: a.commits, last: a.last });
+}
+team.sort((a, b) => b.commits90 - a.commits90 || a.login.localeCompare(b.login));
 
 const out = {
   generatedAt: new Date().toISOString(),
@@ -117,6 +138,7 @@ const out = {
   days,
   projects,
   recent: recent.slice(0, 40),
+  team: team.map(({ avatar, ...m }) => m),
 };
 await writeFile(new URL("../data/activity.json", import.meta.url), JSON.stringify(out, null, 1) + "\n");
 // ---------- carte SVG pour le README de l'organisation ----------
@@ -177,7 +199,8 @@ const markB64 = (await readFile(new URL("../assets/mark-240.png", import.meta.ur
 await writeFile(new URL("activity.svg", R), card(out));
 await writeFile(new URL("../assets/activity.svg", import.meta.url), card(out));
 await writeFile(new URL("hero.svg", R), hero(markB64, out.totals));
-await writeFile(new URL("projects.svg", R), projectsSvg(out.projects));
+await writeFile(new URL("projects.svg", R), projectsSvg(out.projects.slice(0, 6)));
+await writeFile(new URL("team.svg", R), teamSvg(team));
 await writeFile(new URL("stack.svg", R), stack());
 await writeFile(new URL("techconfort.svg", R), spotlight());
 await writeFile(new URL("pillars.svg", R), pillars());

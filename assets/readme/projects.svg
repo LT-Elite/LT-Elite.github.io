@@ -5,65 +5,75 @@
   <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".045"/></pattern><linearGradient id="cta" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B3576"/><stop offset=".6" stop-color="#0F1A38"/><stop offset="1" stop-color="#0A1020"/></linearGradient><linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111B30"/><stop offset="1" stop-color="#090F1C"/></linearGradient></defs>
 <g>
       <rect x="0.5" y="0.5" width="431" height="177" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity=".09"/>
-      <rect x="24" y="22" width="94" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
-      <text x="71" y="38" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">E-commerce</text>
-      <text x="408" y="39" text-anchor="end" font-size="12" font-weight="600" fill="#60A5FA">lebaiserdelamariee.com ↗</text>
-      <text x="24" y="80" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">Le Baiser de la Mariée</text>
-      <text x="24" y="104" font-size="13" fill="#8C9BB4">Boutique en ligne de robes de mariée : catalogue,</text><text x="24" y="123" font-size="13" fill="#8C9BB4">paiement sécurisé, espace client et atelier.</text>
+      <rect x="24" y="22" width="101.2" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
+      <text x="74.6" y="38" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">Application</text>
+      
+      <text x="24" y="80" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">Ankora</text>
+      <text x="24" y="104" font-size="13" fill="#8C9BB4">Application en Go avec cockpit de bureau, panneau web et</text><text x="24" y="123" font-size="13" fill="#8C9BB4">appli mobile, livrée en versions suivies.</text>
       <line x1="24" y1="134" x2="236" y2="134" stroke="#FFFFFF" stroke-opacity=".07"/>
-      <text x="24" y="158" font-size="12.5" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="700">935</tspan> commits · il y a 34 min</text>
-      <polyline points="262,149.52280701754387 274.5,149.94035087719297 287,149.82105263157894 299.5,149.46315789473684 312,150 324.5,149.76140350877193 337,149.3438596491228 349.5,150 362,147.1964912280702 374.5,147.01754385964912 387,116 399.5,142.60350877192982" fill="none" stroke="url(#tx)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-      <polygon points="262,150 262,149.52280701754387 274.5,149.94035087719297 287,149.82105263157894 299.5,149.46315789473684 312,150 324.5,149.76140350877193 337,149.3438596491228 349.5,150 362,147.1964912280702 374.5,147.01754385964912 387,116 399.5,142.60350877192982 399.5,150" fill="#3B82F6" fill-opacity=".12"/>
-      <text x="408" y="166" text-anchor="end" font-size="10.5" fill="#5D6B83">12 semaines</text>
+      <text x="24" y="158" font-size="12.5" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="700">1 529</tspan> commits en 12 sem. · il y a 37 j</text>
+      <polyline points="262,157 274.5,157 287,138.7866004962779 299.5,147.96774193548387 312,141.36724565756825 324.5,143.99751861042182 337,137 349.5,157 362,157 374.5,157 387,157 399.5,157" fill="none" stroke="url(#tx)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <polygon points="262,157 262,157 274.5,157 287,138.7866004962779 299.5,147.96774193548387 312,141.36724565756825 324.5,143.99751861042182 337,137 349.5,157 362,157 374.5,157 387,157 399.5,157 399.5,157" fill="#3B82F6" fill-opacity=".12"/>
+      <text x="408" y="131" text-anchor="end" font-size="10.5" fill="#5D6B83">12 semaines</text>
     </g><g>
       <rect x="448.5" y="0.5" width="431" height="177" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity=".09"/>
-      <rect x="472" y="22" width="101.2" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
-      <text x="522.6" y="38" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">Bot Discord</text>
-      <text x="856" y="39" text-anchor="end" font-size="12" font-weight="600" fill="#60A5FA">praetorian.lelite.ovh ↗</text>
-      <text x="472" y="80" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">Praetorian</text>
-      <text x="472" y="104" font-size="13" fill="#8C9BB4">Bot Discord de modération et de gestion de</text><text x="472" y="123" font-size="13" fill="#8C9BB4">communauté, avec tableau de bord web.</text>
+      <rect x="472" y="22" width="94" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
+      <text x="519" y="38" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">E-commerce</text>
+      <text x="856" y="39" text-anchor="end" font-size="12" font-weight="600" fill="#60A5FA">lebaiserdelamariee.com ↗</text>
+      <text x="472" y="80" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">Le Baiser de la Mariée</text>
+      <text x="472" y="104" font-size="13" fill="#8C9BB4">Boutique en ligne de robes de mariée : catalogue, paiement</text><text x="472" y="123" font-size="13" fill="#8C9BB4">sécurisé, espace client et atelier.</text>
       <line x1="472" y1="134" x2="684" y2="134" stroke="#FFFFFF" stroke-opacity=".07"/>
-      <text x="472" y="158" font-size="12.5" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="700">104</tspan> commits · il y a 6 j</text>
-      <polyline points="710,150 722.5,150 735,150 747.5,150 760,150 772.5,150 785,150 797.5,150 810,150 822.5,150 835,116 847.5,137.47368421052633" fill="none" stroke="url(#tx)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-      <polygon points="710,150 710,150 722.5,150 735,150 747.5,150 760,150 772.5,150 785,150 797.5,150 810,150 822.5,150 835,116 847.5,137.47368421052633 847.5,150" fill="#3B82F6" fill-opacity=".12"/>
-      <text x="856" y="166" text-anchor="end" font-size="10.5" fill="#5D6B83">12 semaines</text>
+      <text x="472" y="158" font-size="12.5" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="700">846</tspan> commits en 12 sem. · il y a 52 j</text>
+      <polyline points="710,156.6485623003195 722.5,154.0926517571885 735,137 747.5,153.86900958466452 760,156.36102236421726 772.5,157 785,157 797.5,157 810,157 822.5,157 835,157 847.5,157" fill="none" stroke="url(#tx)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <polygon points="710,157 710,156.6485623003195 722.5,154.0926517571885 735,137 747.5,153.86900958466452 760,156.36102236421726 772.5,157 785,157 797.5,157 810,157 822.5,157 835,157 847.5,157 847.5,157" fill="#3B82F6" fill-opacity=".12"/>
+      <text x="856" y="131" text-anchor="end" font-size="10.5" fill="#5D6B83">12 semaines</text>
     </g><g>
       <rect x="0.5" y="194.5" width="431" height="177" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity=".09"/>
-      <rect x="24" y="216" width="122.8" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
-      <text x="85.4" y="232" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">Infrastructure</text>
+      <rect x="24" y="216" width="94" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
+      <text x="71" y="232" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">IA · Vidéo</text>
       
-      <text x="24" y="274" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">Identité &amp; outils</text>
-      <text x="24" y="298" font-size="13" fill="#8C9BB4">Identité visuelle, page de l&apos;organisation et outils</text><text x="24" y="317" font-size="13" fill="#8C9BB4">internes.</text>
+      <text x="24" y="274" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">ClipForge</text>
+      <text x="24" y="298" font-size="13" fill="#8C9BB4">Clipping automatisé par IA : des streams aux Shorts 9:16</text><text x="24" y="317" font-size="13" fill="#8C9BB4">publiés sur TikTok, YouTube et Instagram.</text>
       <line x1="24" y1="328" x2="236" y2="328" stroke="#FFFFFF" stroke-opacity=".07"/>
-      <text x="24" y="352" font-size="12.5" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="700">7</tspan> commits · il y a 9 min</text>
-      <polyline points="262,344 274.5,344 287,344 299.5,344 312,344 324.5,344 337,344 349.5,344 362,344 374.5,344 387,344 399.5,310" fill="none" stroke="url(#tx)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-      <polygon points="262,344 262,344 274.5,344 287,344 299.5,344 312,344 324.5,344 337,344 349.5,344 362,344 374.5,344 387,344 399.5,310 399.5,344" fill="#3B82F6" fill-opacity=".12"/>
-      <text x="408" y="360" text-anchor="end" font-size="10.5" fill="#5D6B83">12 semaines</text>
+      <text x="24" y="352" font-size="12.5" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="700">438</tspan> commits en 12 sem. · il y a 6 h</text>
+      <polyline points="262,351 274.5,351 287,351 299.5,351 312,351 324.5,351 337,351 349.5,351 362,351 374.5,331.24691358024694 387,336.679012345679 399.5,331" fill="none" stroke="url(#tx)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <polygon points="262,351 262,351 274.5,351 287,351 299.5,351 312,351 324.5,351 337,351 349.5,351 362,351 374.5,331.24691358024694 387,336.679012345679 399.5,331 399.5,351" fill="#3B82F6" fill-opacity=".12"/>
+      <text x="408" y="325" text-anchor="end" font-size="10.5" fill="#5D6B83">12 semaines</text>
     </g><g>
       <rect x="448.5" y="194.5" width="431" height="177" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity=".09"/>
-      <rect x="472" y="216" width="94" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
-      <text x="519" y="232" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">Entreprise</text>
-      <text x="856" y="233" text-anchor="end" font-size="12" font-weight="600" fill="#60A5FA">tech-confort.store ↗</text>
-      <text x="472" y="274" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">Tech Confort</text>
-      <text x="472" y="298" font-size="13" fill="#8C9BB4">Notre entreprise de maintenance informatique,</text><text x="472" y="317" font-size="13" fill="#8C9BB4">dépannage et sites web.</text>
+      <rect x="472" y="216" width="101.2" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
+      <text x="522.6" y="232" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">Bot Discord</text>
+      <text x="856" y="233" text-anchor="end" font-size="12" font-weight="600" fill="#60A5FA">praetorian.lelite.ovh ↗</text>
+      <text x="472" y="274" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">Praetorian</text>
+      <text x="472" y="298" font-size="13" fill="#8C9BB4">Bot Discord de modération et de gestion de communauté, avec</text><text x="472" y="317" font-size="13" fill="#8C9BB4">tableau de bord web.</text>
       <line x1="472" y1="328" x2="684" y2="328" stroke="#FFFFFF" stroke-opacity=".07"/>
-      <text x="472" y="352" font-size="12.5" fill="#8C9BB4"><tspan fill="#4ADE80">●</tspan> En production · stable</text>
-      
+      <text x="472" y="352" font-size="12.5" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="700">400</tspan> commits en 12 sem. · il y a 22 j</text>
+      <polyline points="710,351 722.5,351 735,343.85223367697597 747.5,350.65635738831617 760,351 772.5,351 785,351 797.5,351 810,331 822.5,351 835,351 847.5,351" fill="none" stroke="url(#tx)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <polygon points="710,351 710,351 722.5,351 735,343.85223367697597 747.5,350.65635738831617 760,351 772.5,351 785,351 797.5,351 810,331 822.5,351 835,351 847.5,351 847.5,351" fill="#3B82F6" fill-opacity=".12"/>
+      <text x="856" y="325" text-anchor="end" font-size="10.5" fill="#5D6B83">12 semaines</text>
     </g><g>
       <rect x="0.5" y="388.5" width="431" height="177" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity=".09"/>
-      <rect x="24" y="410" width="94" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
-      <text x="71" y="426" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">E-commerce</text>
-      <text x="408" y="427" text-anchor="end" font-size="12" font-weight="600" fill="#60A5FA">techrider.fr ↗</text>
-      <text x="24" y="468" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">TechRider</text>
-      <text x="24" y="492" font-size="13" fill="#8C9BB4">Boutique en ligne avec paiement Stripe et suivi de</text><text x="24" y="511" font-size="13" fill="#8C9BB4">commande.</text>
-      <line x1="24" y1="522" x2="236" y2="522" stroke="#FFFFFF" stroke-opacity=".07"/>
-      <text x="24" y="546" font-size="12.5" fill="#8C9BB4"><tspan fill="#4ADE80">●</tspan> En production · stable</text>
+      <rect x="24" y="410" width="79.6" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
+      <text x="63.8" y="426" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">Sécurité</text>
       
+      <text x="24" y="468" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">Shield</text>
+      <text x="24" y="492" font-size="13" fill="#8C9BB4">Notre anti-DDoS maison : détection, défis navigateur et</text><text x="24" y="511" font-size="13" fill="#8C9BB4">bascule automatique devant nos sites.</text>
+      <line x1="24" y1="522" x2="236" y2="522" stroke="#FFFFFF" stroke-opacity=".07"/>
+      <text x="24" y="546" font-size="12.5" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="700">46</tspan> commits en 12 sem. · il y a 1 j</text>
+      <polyline points="262,545 274.5,545 287,545 299.5,545 312,545 324.5,538.0434782608696 337,536.304347826087 349.5,545 362,541.5217391304348 374.5,545 387,525 399.5,544.1304347826087" fill="none" stroke="url(#tx)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <polygon points="262,545 262,545 274.5,545 287,545 299.5,545 312,545 324.5,538.0434782608696 337,536.304347826087 349.5,545 362,541.5217391304348 374.5,545 387,525 399.5,544.1304347826087 399.5,545" fill="#3B82F6" fill-opacity=".12"/>
+      <text x="408" y="519" text-anchor="end" font-size="10.5" fill="#5D6B83">12 semaines</text>
     </g><g>
-      <rect x="448.5" y="388.5" width="431" height="177" rx="16" fill="url(#cta)" stroke="url(#tx)" stroke-opacity=".7"/>
-      <text x="472" y="440" font-size="12" font-weight="700" fill="#60A5FA" letter-spacing="2">UN PROJET ?</text>
-      <text x="472" y="476" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">On le construit, on l'héberge,</text>
-      <text x="472" y="504" font-size="21" font-weight="700" fill="url(#tx)" letter-spacing="-.4">on l'automatise.</text>
-      <text x="472" y="542" font-size="13" font-weight="600" fill="#E8EEF8">tech-confort.store ↗</text>
+      <rect x="448.5" y="388.5" width="431" height="177" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity=".09"/>
+      <rect x="472" y="410" width="79.6" height="24" rx="12" fill="#3B82F6" fill-opacity=".14" stroke="#60A5FA" stroke-opacity=".25"/>
+      <text x="511.8" y="426" text-anchor="middle" font-size="11.5" font-weight="600" fill="#93C5FD">Outil 3D</text>
+      
+      <text x="472" y="468" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">SkinForge</text>
+      <text x="472" y="492" font-size="13" fill="#8C9BB4">Générateur local de skins et vêtements pour s&amp;box, piloté</text><text x="472" y="511" font-size="13" fill="#8C9BB4">par Blender, sans IA ni cloud.</text>
+      <line x1="472" y1="522" x2="684" y2="522" stroke="#FFFFFF" stroke-opacity=".07"/>
+      <text x="472" y="546" font-size="12.5" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="700">12</tspan> commits en 12 sem. · il y a 4 h</text>
+      <polyline points="710,545 722.5,545 735,545 747.5,545 760,545 772.5,545 785,545 797.5,545 810,545 822.5,545 835,545 847.5,525" fill="none" stroke="url(#tx)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <polygon points="710,545 710,545 722.5,545 735,545 747.5,545 760,545 772.5,545 785,545 797.5,545 810,545 822.5,545 835,545 847.5,525 847.5,545" fill="#3B82F6" fill-opacity=".12"/>
+      <text x="856" y="519" text-anchor="end" font-size="10.5" fill="#5D6B83">12 semaines</text>
     </g>
 </svg>

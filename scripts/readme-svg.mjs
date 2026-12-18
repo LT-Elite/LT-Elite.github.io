@@ -71,7 +71,7 @@ export function hero(markPngB64, totals) {
 }
 
 export function projects(list) {
-  const items = list.filter((p) => p.label !== "Projets internes");
+  const items = list;
   const W = 880, GAP = 16, CW = (W - GAP) / 2, CH = 178, cols = 2;
   const withCta = items.length % 2 === 1;
   const n = items.length + (withCta ? 1 : 0);
@@ -79,10 +79,9 @@ export function projects(list) {
   const cards = items.map((p, i) => {
     const x = (i % cols) * (CW + GAP), y = Math.floor(i / cols) * (CH + GAP);
     const weeks = p.weeks || Array(12).fill(0), mx = Math.max(1, ...weeks);
-    const pts = weeks.map((v, k) => `${x + 262 + k * 12.5},${y + 150 - (v / mx) * 34}`).join(" ");
-    const desc = wrap(p.description, 52, 2).map((l, k) => `<text x="${x + 24}" y="${y + 104 + k * 19}" font-size="13" fill="#8C9BB4">${esc(l)}</text>`).join("");
-    const active = p.commits > 0;
-    const status = active ? `<tspan fill="#E8EEF8" font-weight="700">${nf(p.commits)}</tspan> commits · ${esc(ago(p.lastCommit))}` : `<tspan fill="#4ADE80">●</tspan> En production · stable`;
+    const pts = weeks.map((v, k) => `${x + 262 + k * 12.5},${y + 157 - (v / mx) * 20}`).join(" ");
+    const desc = wrap(p.description, 60, 2).map((l, k) => `<text x="${x + 24}" y="${y + 104 + k * 19}" font-size="13" fill="#8C9BB4">${esc(l)}</text>`).join("");
+    const status = p.recent > 0 ? `<tspan fill="#E8EEF8" font-weight="700">${nf(p.recent)}</tspan> commits en 12 sem. · ${esc(ago(p.lastCommit))}` : `<tspan fill="#4ADE80">●</tspan> En production · stable`;
     const tw = Math.max(64, esc(p.category).length * 7.2 + 22);
     return `<g>
       <rect x="${x + .5}" y="${y + .5}" width="${CW - 1}" height="${CH - 1}" rx="16" fill="url(#card)" stroke="#FFFFFF" stroke-opacity=".09"/>
@@ -93,9 +92,9 @@ export function projects(list) {
       ${desc}
       <line x1="${x + 24}" y1="${y + 134}" x2="${x + 236}" y2="${y + 134}" stroke="#FFFFFF" stroke-opacity=".07"/>
       <text x="${x + 24}" y="${y + 158}" font-size="12.5" fill="#8C9BB4">${status}</text>
-      ${active ? `<polyline points="${pts}" fill="none" stroke="url(#tx)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-      <polygon points="${x + 262},${y + 150} ${pts} ${x + 262 + 11 * 12.5},${y + 150}" fill="#3B82F6" fill-opacity=".12"/>
-      <text x="${x + CW - 24}" y="${y + 166}" text-anchor="end" font-size="10.5" fill="#5D6B83">12 semaines</text>` : ""}
+      ${p.recent > 0 ? `<polyline points="${pts}" fill="none" stroke="url(#tx)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+      <polygon points="${x + 262},${y + 157} ${pts} ${x + 262 + 11 * 12.5},${y + 157}" fill="#3B82F6" fill-opacity=".12"/>
+      <text x="${x + CW - 24}" y="${y + 131}" text-anchor="end" font-size="10.5" fill="#5D6B83">12 semaines</text>` : ""}
     </g>`;
   }).join("") + (withCta ? (() => {
     const i = items.length, x = (i % cols) * (CW + GAP), y = Math.floor(i / cols) * (CH + GAP);
@@ -104,7 +103,7 @@ export function projects(list) {
       <text x="${x + 24}" y="${y + 52}" font-size="12" font-weight="700" fill="#60A5FA" letter-spacing="2">UN PROJET ?</text>
       <text x="${x + 24}" y="${y + 88}" font-size="21" font-weight="700" fill="#F5F8FD" letter-spacing="-.4">On le construit, on l'héberge,</text>
       <text x="${x + 24}" y="${y + 116}" font-size="21" font-weight="700" fill="url(#tx)" letter-spacing="-.4">on l'automatise.</text>
-      <text x="${x + 24}" y="${y + 154}" font-size="13" font-weight="600" fill="#E8EEF8">tech-confort.store ↗</text>
+      <text x="${x + 24}" y="${y + 154}" font-size="13" font-weight="600" fill="#E8EEF8">tech-confort.site ↗</text>
     </g>`;
   })() : "");
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${F}">
@@ -162,7 +161,7 @@ ${chipSvg}
     <path d="M37 42l7 7 14-14" stroke="#60A5FA"/>
   </g>
 </g>
-<text x="760" y="176" text-anchor="middle" font-size="13.5" font-weight="700" fill="url(#tx)">tech-confort.store ↗</text>
+<text x="760" y="176" text-anchor="middle" font-size="13.5" font-weight="700" fill="url(#tx)">tech-confort.site ↗</text>
 </svg>
 `;
 }
@@ -197,3 +196,29 @@ ${cards.join("")}
 `;
 }
 const y0 = 0;
+
+// Équipe : une carte par membre, avatar intégré en base64 (GitHub ne charge pas les images externes d'un SVG).
+export function team(list) {
+  const W = 880, GAP = 12, n = Math.max(1, list.length), cols = Math.min(n, 5);
+  const CW = (W - (cols - 1) * GAP) / cols, CH = 196, rows = Math.ceil(n / cols), H = rows * CH + (rows - 1) * GAP;
+  const cards = list.map((m, i) => {
+    const x = (i % cols) * (CW + GAP), y = Math.floor(i / cols) * (CH + GAP), cx = x + CW / 2;
+    const name = m.name.length > 18 ? m.name.slice(0, 17) + "…" : m.name;
+    const act = m.commits90 > 0 ? `<tspan fill="#E8EEF8" font-weight="700">${nf(m.commits90)}</tspan> commits · 90 j` : "Membre de l'équipe";
+    return `<a href="${esc(m.url)}"><g>
+      <rect x="${x + .5}" y="${y + .5}" width="${CW - 1}" height="${CH - 1}" rx="16" fill="url(#tc)" stroke="#FFFFFF" stroke-opacity=".09"/>
+      <circle cx="${cx}" cy="${y + 64}" r="38" fill="none" stroke="url(#tx)" stroke-width="2.5"/>
+      <clipPath id="av${i}"><circle cx="${cx}" cy="${y + 64}" r="34"/></clipPath>
+      ${m.avatar ? `<image href="${m.avatar}" x="${cx - 34}" y="${y + 30}" width="68" height="68" clip-path="url(#av${i})" preserveAspectRatio="xMidYMid slice"/>` : `<circle cx="${cx}" cy="${y + 64}" r="34" fill="#1E4C99"/>`}
+      ${m.last && Date.now() - new Date(m.last) < 7 * 864e5 ? `<circle cx="${cx + 27}" cy="${y + 91}" r="7" fill="#22C55E" stroke="#0B1220" stroke-width="3"><title>Actif cette semaine</title></circle>` : ""}
+      <text x="${cx}" y="${y + 130}" text-anchor="middle" font-size="15.5" font-weight="700" fill="#F5F8FD">${esc(name)}</text>
+      <text x="${cx}" y="${y + 150}" text-anchor="middle" font-size="12" fill="#60A5FA">@${esc(m.login)}</text>
+      <text x="${cx}" y="${y + 176}" text-anchor="middle" font-size="12" fill="#8C9BB4">${act}</text>
+    </g></a>`;
+  }).join("");
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${F}">
+<defs>${DEFS}<linearGradient id="tc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111B30"/><stop offset="1" stop-color="#090F1C"/></linearGradient></defs>
+${cards}
+</svg>
+`;
+}

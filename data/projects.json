@@ -1,5 +1,5 @@
 {
-  "_comment": "Ce qui est publié sur la page. hidden=true : le dépôt est totalement exclu (ni nom, ni totaux). showMessages=true : les messages de commit sont publics. Un dépôt absent de cette liste compte dans « Projets internes », sauf s'il a le topic GitHub « lt-showcase » : il s'affiche alors avec son nom, sa description et son lien.",
+  "_comment": "Ce qui est publié sur la page. hidden=true : le dépôt est totalement exclu (ni nom, ni totaux). showMessages=true : les messages de commit sont publics. Un dépôt absent de cette liste s'affiche tout seul avec son nom et sa description GitHub (messages de commit privés). Les cartes du README montrent les 6 projets les plus actifs sur 12 semaines.",
   "showcaseTopic": "lt-showcase",
   "projects": {
     "LBMProvence-v3": {
@@ -26,14 +26,14 @@
     "tech-confortv2": {
       "label": "Tech Confort",
       "category": "Entreprise",
-      "url": "https://tech-confort.store",
+      "url": "https://tech-confort.site",
       "description": "Notre entreprise de maintenance informatique, dépannage et sites web.",
       "showMessages": true
     },
     "TechConfort-Provence-Website": {
       "label": "Tech Confort",
       "category": "Entreprise",
-      "url": "https://tech-confort.store",
+      "url": "https://tech-confort.site",
       "description": "Notre entreprise de maintenance informatique, dépannage et sites web.",
       "showMessages": true
     },
@@ -60,8 +60,40 @@
     "autorain": {
       "hidden": true
     },
-    "AnkaBot": {
-      "hidden": true
+    "clipforge": {
+      "label": "ClipForge",
+      "category": "IA · Vidéo",
+      "url": null,
+      "description": "Clipping automatisé par IA : des streams aux Shorts 9:16 publiés sur TikTok, YouTube et Instagram.",
+      "showMessages": false
+    },
+    "AnkoraBot": {
+      "label": "Ankora",
+      "category": "Application",
+      "url": null,
+      "description": "Application en Go avec cockpit de bureau, panneau web et appli mobile, livrée en versions suivies.",
+      "showMessages": false
+    },
+    "skinforge": {
+      "label": "SkinForge",
+      "category": "Outil 3D",
+      "url": null,
+      "description": "Générateur local de skins et vêtements pour s&box, piloté par Blender, sans IA ni cloud.",
+      "showMessages": false
+    },
+    "rouletteforge": {
+      "label": "RouletteForge",
+      "category": "Labo",
+      "url": null,
+      "description": "Laboratoire de balistique de la roulette : suivi vidéo de la bille, physique et roue 3D (Electron + Python).",
+      "showMessages": false
+    },
+    "detectddos": {
+      "label": "Shield",
+      "category": "Sécurité",
+      "url": null,
+      "description": "Notre anti-DDoS maison : détection, défis navigateur et bascule automatique devant nos sites.",
+      "showMessages": false
     }
   }
 }
