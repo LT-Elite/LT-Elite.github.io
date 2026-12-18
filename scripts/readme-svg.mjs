@@ -120,15 +120,15 @@ ${cards}
 // Stack : logos Simple Icons (data/stack.json) dans la couleur de la marque, éclaircie si trop sombre pour le fond.
 export function stack(items) {
   const lum = (h) => { const n = parseInt(h.slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255; };
-  const W = 880, RH = 46, GAP = 10, rows = [[]]; let used = 0;
+  const W = 880, PAD = 24, IW = W - 2 * PAD, RH = 46, GAP = 10, rows = [[]]; let used = 0;
   for (const it of items) {                     // répartit en lignes, puis centre chaque ligne
     const w = Math.round(it.name.length * 7.3 + 58);
-    if (used + w > W) { rows.push([]); used = 0; }
+    if (used + w > IW) { rows.push([]); used = 0; }
     rows.at(-1).push({ ...it, w }); used += w + GAP;
   }
   let out = "";
   rows.forEach((row, r) => {
-    let x = (W - row.reduce((s, it) => s + it.w + GAP, -GAP)) / 2; const y = r * (RH + GAP);
+    let x = (W - row.reduce((s, it) => s + it.w + GAP, -GAP)) / 2; const y = PAD + r * (RH + GAP);
     for (const it of row) {
     const c = lum(it.hex) < 0.28 ? "#E8EEF8" : it.hex, w = it.w;
     const icon = it.path
@@ -139,8 +139,11 @@ export function stack(items) {
     x += w + GAP;
     }
   });
-  const H = rows.length * (RH + GAP) - GAP;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${F}">${out}</svg>\n`;
+  const H = rows.length * (RH + GAP) - GAP + 2 * PAD;
+  // fond sombre comme les autres cartes : lisible aussi avec le thème clair de GitHub
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="${F}"><defs>${DEFS}</defs>
+<rect width="${W}" height="${H}" rx="18" fill="url(#bg)"/><rect width="${W}" height="${H}" rx="18" fill="url(#grid)"/>
+<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>${out}</svg>\n`;
 }
 
 // Carte vitrine de l'entreprise Tech Confort.
