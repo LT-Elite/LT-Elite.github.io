@@ -95,5 +95,14 @@
       "description": "Notre anti-DDoS maison : détection, défis navigateur et bascule automatique devant nos sites.",
       "showMessages": false
     }
+  },
+  "team": {
+    "_comment": "La carte Équipe montre les membres visibles et les auteurs de commits. include : membres sans commit ni appartenance publique. exclude : comptes à ne jamais montrer (outils, bots).",
+    "include": [
+      "HumanQueen"
+    ],
+    "exclude": [
+      "codex"
+    ]
   }
 }

@@ -110,9 +110,11 @@ const projects = [...byProject.values()]
 
 // Équipe : membres de l'organisation (sinon les auteurs des commits), avatars à jour à chaque passage
 // membres visibles avec le jeton (souvent seulement les publics) + tous les auteurs de commits
+const TEAM = conf.team || {};
 let logins = [...authors];
 try { logins = [...new Set([...(await gh(`/orgs/${ORG}/members`)).filter((m) => m.type !== "Bot").map((m) => m.login), ...authors])]; }
 catch (e) { console.warn(`membres indisponibles (${e.message}) : auteurs des commits seulement`); }
+logins = [...new Set([...logins, ...(TEAM.include || [])])].filter((l) => !(TEAM.exclude || []).includes(l));
 const team = [];
 for (const login of logins) {
   const [u] = await gh(`/users/${login}`).catch(() => [{}]);
