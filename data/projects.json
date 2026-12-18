@@ -97,12 +97,10 @@
     }
   },
   "team": {
-    "_comment": "La carte Équipe montre les membres visibles et les auteurs de commits. include : membres sans commit ni appartenance publique. exclude : comptes à ne jamais montrer (outils, bots).",
+    "_comment": "La carte Équipe montre les membres visibles et les auteurs de commits. Les comptes d'IA et les bots (Claude, Codex, Copilot, [bot]…) sont écartés automatiquement. include : membres sans commit ni appartenance publique. exclude : autres comptes à cacher.",
     "include": [
       "HumanQueen"
     ],
-    "exclude": [
-      "codex"
-    ]
+    "exclude": []
   }
 }

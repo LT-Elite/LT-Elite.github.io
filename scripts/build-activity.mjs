@@ -114,7 +114,9 @@ const TEAM = conf.team || {};
 let logins = [...authors];
 try { logins = [...new Set([...(await gh(`/orgs/${ORG}/members`)).filter((m) => m.type !== "Bot").map((m) => m.login), ...authors])]; }
 catch (e) { console.warn(`membres indisponibles (${e.message}) : auteurs des commits seulement`); }
-logins = [...new Set([...logins, ...(TEAM.include || [])])].filter((l) => !(TEAM.exclude || []).includes(l));
+// jamais d'IA ni de bot dans l'équipe : détection sur le compte et sur le nom affiché
+const AI = /\[bot\]|\b(claude|codex|copilot|chatgpt|gpt|openai|anthropic|cursor|devin|gemini|dependabot|renovate|github-actions)\b|bot$/i;
+logins = [...new Set([...logins, ...(TEAM.include || [])])].filter((l) => !(TEAM.exclude || []).includes(l) && !AI.test(l));
 const team = [];
 for (const login of logins) {
   const [u] = await gh(`/users/${login}`).catch(() => [{}]);
@@ -123,6 +125,7 @@ for (const login of logins) {
     const r = await fetch(`https://avatars.githubusercontent.com/u/${u.id}?s=160`);
     if (r.ok) avatar = `data:${r.headers.get("content-type") || "image/png"};base64,${Buffer.from(await r.arrayBuffer()).toString("base64")}`;
   } catch {}
+  if (u.type === "Bot" || AI.test(u.name || "")) continue;
   const a = byAuthor.get(login) || { commits: 0, last: null };
   team.push({ login, name: u.name || login, avatar, url: u.html_url || `https://github.com/${login}`, commits90: a.commits, last: a.last });
 }
