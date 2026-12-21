@@ -57,6 +57,7 @@ const byProject = new Map();
 const recent = [];
 const authors = new Set();
 const byAuthor = new Map(); // commits des 90 derniers jours par membre
+const members = {}; // par membre : commits par projet public (total et 12 semaines), pour les profils
 
 for (const repo of repos) {
   let meta = cfg[repo.name];
@@ -82,6 +83,10 @@ for (const repo of repos) {
     const login = c.author?.type === "Bot" ? null : c.author?.login || null;
     if (login) {
       authors.add(login);
+      const mine = ((members[login] ||= {})[meta.label] ||= { commits: 0, weeks: Array(12).fill(0), last: null });
+      mine.commits++;
+      if (wk < 12) mine.weeks[11 - wk]++;
+      if (!mine.last || date > mine.last) mine.last = date;
       if (wk < 13) { const a = byAuthor.get(login) || { commits: 0, last: null }; a.commits++; if (!a.last || date > a.last) a.last = date; byAuthor.set(login, a); }
     }
     recent.push({
@@ -146,6 +151,7 @@ const out = {
   projects,
   recent: recent.slice(0, 40),
   team: team.map(({ avatar, ...m }) => m),
+  members,
 };
 await writeFile(new URL("../data/activity.json", import.meta.url), JSON.stringify(out, null, 1) + "\n");
 // ---------- carte SVG pour le README de l'organisation ----------
