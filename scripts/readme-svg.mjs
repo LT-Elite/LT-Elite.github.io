@@ -63,7 +63,7 @@ export function hero(markPngB64, totals) {
     <circle class="live" cx="422" cy="226" r="5" fill="#22C55E"/><circle cx="422" cy="226" r="5" fill="#22C55E"/>
     <text x="436" y="231" font-size="14" fill="#8C9BB4"><tspan fill="#E8EEF8" font-weight="600">${nf(totals.last30)}</tspan> commits ces 30 derniers jours</text>
   </g>
-  <text class="in d3" x="414" y="258" font-size="13" fill="#5D6B83">Maintenance informatique  ·  Sites web  ·  Bots  ·  Infrastructure</text>
+  <text class="in d3" x="414" y="258" font-size="13" fill="#5D6B83">Maintenance informatique  ·  Sites web  ·  Bots  ·  Vidéo IA  ·  Infrastructure</text>
 </g>
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="21.5" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>
 </svg>
@@ -189,7 +189,7 @@ ${chipSvg}
 export function pillars() {
   const W = 880, GAP = 16, CW = (W - 2 * GAP) / 3, H = 214;
   const items = [
-    ["01", "Build", "Sites, boutiques et bots en TypeScript, Next.js et Go. Chaque changement est revu et testé.",
+    ["01", "Build", "Sites, boutiques, bots et vidéo par IA, en TypeScript, Go et Python. Tout est revu et testé.",
       '<path d="M8 6l-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/>'],
     ["02", "Host", "Notre propre cloud : cluster Proxmox, services isolés, Cloudflare en façade et sauvegardes chaque nuit.",
       '<rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/>'],
